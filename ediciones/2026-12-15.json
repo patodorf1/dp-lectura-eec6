@@ -1,0 +1,387 @@
+{
+  "fecha": "Martes 15 de diciembre de 2026",
+  "fuentes": "Infobae, La Nación, Ámbito, Perfil, TechCrunch, Google, Hugging Face, DeepSeek, GitHub, iProUP, The Startup Journal",
+  "lead": "dep0",
+  "notas": [
+    {
+      "b": "Arruabarrena pidió defensor, volante y extremo. Con Argentinos hay oferta rechazada; con Talleres, solo charlas informales.",
+      "body": [
+        "Boca todavía no cerró ningún refuerzo. Tiene dos negociaciones en marcha para 2027. Hace tres días se sabía que buscaba zaguero, volante y lateral. Ahora hay nombres.",
+        "Rodolfo Arruabarrena pidió un marcador central, un volante y un extremo derecho. Lo planteó en una reunión con Juan Román Riquelme. Según La Nación, Francisco Álvarez es el primer nombre de la lista que acordaron. El técnico pasa la Navidad en España, pero sigue el mercado de cerca.",
+        "Álvarez es un zaguero sanjuanino de 26 años. Argentinos lo compró a Talleres en 2024 y su contrato llega hasta 2029. El presidente Cristian Malaspina confirmó que lo venden. El club atraviesa una situación económica delicada. Infobae agrega que lo cederán a quien pague más. Boca presentó una oferta formal cercana a los 3,5 millones de dólares. Argentinos la rechazó porque quedó lejos de lo que pide. Según Infobae, el club llegó a tasar el pase en 5,5 millones.",
+        "Falta definir qué porcentaje de los derechos compraría Boca. Infobae dice que quiere el cien por ciento. Surgió la idea de sumar a Nicolás Figal y Lucas Blondel en el pago. Figal ya sabe que no entra en los planes de 2027. Blondel debe volver de su préstamo en Huracán. Esa vía todavía no prosperó. Boca quiere cerrar antes de la pretemporada, que arranca el 2 de enero en Ezeiza.",
+        "Con Matías Galarza, volante de Talleres, el panorama es más lento. Boca no hizo una oferta formal. Hay charlas con el representante del jugador. Infobae dice que él tiene acuerdo de palabra y quiere ir a Boca. Se prevé una reunión entre los clubes en los próximos días. En septiembre, Boca ofreció 4 millones de dólares por el 80 por ciento del pase. No prosperó.",
+        "Talleres tiene el 60 por ciento de los derechos y el Genk belga, el 40. Según Infobae, Andrés Fassi pediría alrededor de 4 millones. Llegaron ofertas formales de Brasil y México. Además, Talleres le debe a Boca unos 2,5 millones de dólares. Es por el pase de Cristian Pavón.",
+        "Ámbito informó este lunes que Malcom Braida se queda en Boca. Arruabarrena lo quiere para 2027 porque juega de lateral por los dos lados. Por eso el lateral izquierdo dejó de ser prioridad, aunque no se descarta reforzarlo. Para el extremo derecho, el ecuatoriano Gonzalo Plata, de Flamengo, figura en carpeta."
+      ],
+      "id": "dep0",
+      "sec": "Deportes",
+      "src": "Infobae / La Nación / Ámbito",
+      "t": "Boca va por Álvarez y Galarza, pero todavía no cerró ninguno",
+      "u": "https://www.infobae.com/deportes/2026/12/14/boca-juniors-negocia-en-simultaneo-por-dos-figuras-del-futbol-argentino-que-falta-para-que-sean-refuerzos/",
+      "v": "Boca"
+    },
+    {
+      "b": "La actualización define los bombos de la Libertadores y la Sudamericana 2027. Boca y River no podrán cruzarse en la fase de grupos.",
+      "body": [
+        "La Conmebol actualizó su ranking de clubes y Boca quedó tercero. River es cuarto. Los puestos definen los bombos del sorteo de la Libertadores y la Sudamericana 2027.",
+        "Arriba están Palmeiras y Flamengo, primero y segundo. Detrás de los dos argentinos aparecen Atlético Mineiro, Peñarol, San Pablo y Fluminense. Después vienen Liga de Quito, Nacional y Estudiantes de La Plata.",
+        "Según Infobae, Boca subió al tercer lugar. Fue eliminado en la fase de grupos de la Libertadores 2026. Pero ganó la Sudamericana, con victoria en la final ante Atlético Mineiro. Pesa además su historial acumulado.",
+        "River bajó al cuarto puesto. Quedó afuera en octavos de la Sudamericana. Su título en el Clausura sumó poco. Solo aportó el bono de campeón local, que se reduce porque es un torneo corto.",
+        "El ranking mezcla tres factores. Pesan más los resultados de los últimos diez años. Cada año vale 10 por ciento menos que el anterior. Se suma un historial desde 1960. También hay 50 puntos anuales para el campeón local.",
+        "Por reglamento, Boca y River irán al Bombo 1. No pueden cruzarse en la fase de grupos. El sorteo está previsto para marzo de 2027. Los otros cabezas de serie de la Libertadores son seis. Son Palmeiras, Flamengo, Peñarol, Fluminense, Independiente del Valle y Olimpia.",
+        "Hay siete argentinos en el top 30. Racing es 12, Lanús 22, Independiente 27 y Vélez 29. Brasil aporta 12 clubes."
+      ],
+      "id": "dep1",
+      "sec": "Deportes",
+      "src": "Infobae",
+      "t": "Boca quedó tercero y River cuarto en el ranking de clubes de la Conmebol",
+      "u": "https://www.infobae.com/deportes/2026/12/14/la-conmebol-actualizo-el-ranking-con-los-mejores-30-equipos-de-la-libertadores-como-quedaron-boca-y-river-tras-sus-titulos/",
+      "v": "Libertadores"
+    },
+    {
+      "b": "El comentarista de ESPN dijo que lo leyeron como un ataque a Argentina. Su queja apuntaba al uso del VAR, afirmó.",
+      "body": [
+        "Vito de Palma, comentarista italoargentino de ESPN, tuvo que aclarar sus palabras. Lo hizo tras el clásico Lazio-Roma. Lazio ganó 2 a 1 por la fecha 15 de la Serie A.",
+        "Antes del descanso, Matías Soulé marcó con un remate desde afuera del área. El VAR revisó la jugada desde su inicio y encontró una mano de Paulo Dybala. El gol se anuló.",
+        "De Palma coincidió con que la mano era clara. Pero dijo que el VAR no puede retroceder tanto. Agregó que eso pasa solo en el Mundial y a favor de Argentina. El video superó las 396.000 vistas en X. Muchos usuarios argentinos lo criticaron.",
+        "Se refería a los octavos de final del Mundial 2026 ante Egipto. Fue el 7 de julio en Atlanta. El VAR anuló un gol de Mostafa Ziko. Revisó una jugada previa entre Marwan Attia y Lisandro Martínez. Ocurrió a unos cien metros del arco argentino. El árbitro François Letexier ratificó la anulación. Argentina ganó 3 a 2 y pasó a cuartos. Marcaron Cristian Romero, Lionel Messi y Enzo Fernández.",
+        "En X, De Palma contó que lo leyeron como un ataque a Argentina. Dijo que eso no va con él y que recibió una enorme cantidad de insultos. Compartió una entrevista de A24, posterior a la final del Mundial que Argentina perdió. Allí describió al país como su segunda patria. Dos de sus hijos y un nieto nacieron acá.",
+        "En otro mensaje dijo que el gol anulado a Roma le recordó el de Egipto. Sostuvo que retroceder tanto con el VAR va contra el espíritu del juego. Aseguró que diría lo mismo si se tratara de Lazio o de Argentina. Para él, el tema es el reglamento, no la lealtad a un país.",
+        "En esa entrevista también rechazó que Argentina sea un país racista. Contó que llegó en 1983, a los 24 años. Dijo que es el país menos racista que conoce."
+      ],
+      "id": "dep2",
+      "sec": "Deportes",
+      "src": "Infobae",
+      "t": "Vito de Palma aclaró su comentario sobre la Selección en el clásico Lazio-Roma",
+      "u": "https://www.infobae.com/deportes/2026/12/14/el-descargo-de-vito-de-palma-tras-el-dardo-a-la-seleccion-argentina-que-encendio-las-redes-durante-el-clasico-entre-lazio-y-roma/",
+      "v": "Selección"
+    },
+    {
+      "b": "El director del equipo renunció una semana después de Abu Dhabi. Su salida llega tras un año de choques entre Leclerc y Hamilton.",
+      "body": [
+        "Fred Vasseur renunció como director de Ferrari. Fue una semana después del Gran Premio de Abu Dhabi, que cerró la temporada 2026. La escudería aceptó la dimisión con efecto inmediato. Llevaba cuatro años en el cargo. Habló de motivos personales.",
+        "Benedetto Vigna, consejero delegado de Ferrari, asume de forma interina. Supervisará la preparación de 2027. La búsqueda del reemplazo arranca ya e incluye candidatos de adentro y de afuera. Debe terminar antes del inicio de la temporada 2027. John Elkann, presidente de Ferrari, agradeció a Vasseur y dijo que respetan su decisión. Leclerc y Hamilton siguen en 2027.",
+        "Ferrari no confirmó candidatos. Según Infobae, el que más suena es Massimo Rivola. Es italiano, tiene 55 años y hoy es CEO de Aprilia Racing. Fue director deportivo de Ferrari y dirigió su academia de pilotos. También aparece Christian Horner, ex jefe de Red Bull, aunque habría perdido terreno. Se mencionan además Antonello Coletta y Jérôme d'Ambrosio. Coletta ganó tres veces seguidas las 24 Horas de Le Mans. D'Ambrosio es el subdirector actual.",
+        "La salida llega tras un año de roces internos. En 2025, Leclerc le había sacado ventaja a Hamilton. En 2026 estuvieron parejos. Hubo cruces por la estrategia de boxes, toques en pista y sanciones.",
+        "En Monza, Leclerc sacó a Hamilton de la pista en una maniobra defensiva. En México, ambos Ferrari se fueron afuera al intentar un sobrepaso, y ganó Verstappen. Vasseur convocó una reunión de emergencia antes de Brasil.",
+        "El golpe más fuerte fue en Las Vegas. Leclerc chocó la parte trasera del auto de Hamilton mientras peleaban por el sexto puesto. Los comisarios le dieron diez segundos de sanción y terminó décimo. Hamilton fue séptimo. Vasseur habló de falta de respeto hacia el equipo, los sponsors y la fábrica.",
+        "Poco después admitió que la convivencia era inmanejable. Dijo que, de prever esa fricción, no habría juntado a los dos. Para Catar y Abu Dhabi impuso reglas estrictas. Nada de duelos directos y prioridad a conservar posiciones. Ferrari cerró el año sin victorias en carreras principales."
+      ],
+      "id": "fon0",
+      "sec": "Fórmula 1",
+      "src": "Infobae",
+      "t": "Vasseur se va de Ferrari: quiénes suenan para reemplazarlo",
+      "u": "https://www.infobae.com/deportes/2026/12/14/impacto-en-la-formula-1-el-director-de-ferrari-fred-vasseur-renuncio-a-su-cargo-tras-la-crisis-interna-que-se-desato-entra-leclerc-y-hamilton/",
+      "v": "Ferrari"
+    },
+    {
+      "b": "Guy Martin, director global de marketing del equipo, habló de la exhibición del 26 de abril en Buenos Aires.",
+      "body": [
+        "Alpine dice que el road show de Colapinto mostró un público listo para la F1. Lo contó Guy Martin, director global de marketing del equipo, a la revista Sector.",
+        "La exhibición fue el 26 de abril de 2026, en la avenida del Libertador. Fue un circuito callejero de dos kilómetros. Según Infobae, asistieron unas 600.000 personas. Colapinto manejó un Lotus E20 de 2012, con los colores de Alpine. También manejó una réplica del Mercedes W196 de Fangio.",
+        "Se aprovechó una ventana de cinco semanas en el calendario. Quedó libre por la postergación del GP de Baréin y la cancelación del de Arabia. La Ciudad se ocupó del cierre de calles y la seguridad. El gasto corrió en buena parte por los patrocinadores de Colapinto.",
+        "Argentina no tiene una carrera de F1 desde el 12 de abril de 1998.",
+        "Martin dijo que los fanáticos argentinos se volcaron con el equipo. Para él, fue fantástico ver tanto apoyo. Argentina lleva casi 30 años sin carrera. Sostuvo que la F1 y Alpine no necesitan presentarse acá. El cariño y la pasión ya existen y esperan ser recompensados. Contó que se encontró un hueco en la agenda y todos aceptaron enseguida. Habló de un potencial sin explotar en Latinoamérica.",
+        "Para Alpine, Argentina es un mercado que se activa, no que se construye de cero. Colapinto tiene 23 años. En 2026 sumó sus primeros puntos con el equipo en el GP de China. Su mejor resultado fue un sexto puesto en Canadá, que repitió en Las Vegas. Puntuó en 9 de las 23 fechas."
+      ],
+      "id": "fon1",
+      "sec": "Fórmula 1",
+      "src": "Infobae",
+      "t": "Alpine: el road show de Colapinto mostró un público listo para la F1",
+      "u": "https://www.infobae.com/deportes/2026/12/14/alpine-revelo-el-impacto-que-tuvo-el-road-show-de-colapinto-en-un-f1-en-buenos-aires-el-amor-y-la-pasion-estan-ahi/",
+      "v": "Colapinto"
+    },
+    {
+      "b": "El piloto argentino de 18 años integra la academia de Red Bull y en 2027 correrá su segundo año de Fórmula 3.",
+      "body": [
+        "Mattia Colnaghi tiene 18 años y nació en Monza, Italia. Compite con licencia argentina por su madre, que es de Chubut. Integra la academia de jóvenes pilotos de Red Bull. No es piloto de Fórmula 1. Infobae lo entrevistó.",
+        "Colnaghi dijo que Red Bull no tiene miedo de poner jóvenes en un F1. Para él, la marca demostró que con resultados se puede llegar. Según la nota, hoy el equipo principal tiene a Max Verstappen e Isack Hadjar. En Racing Bulls están Liam Lawson y Arvid Lindblad. Nikola Tsolov es reserva.",
+        "En 2026 corrió su primera temporada de Fórmula 3 con MP Motorsport. Contó que tuvo un período de adaptación. El auto no fue tan competitivo como esperaba. En la segunda mitad sumó puntos en cinco de las últimas nueve carreras. Hizo cuatro cuartos puestos seguidos. Dijo que lo que más aprendió fue a manejar el neumático Pirelli.",
+        "En 2027 correrá con Campos Racing, que según Infobae lleva dos campeonatos seguidos. Su compañero será el mexicano Ernesto Rivera. Colnaghi dijo que apunta a pelear el título. Probó el auto en Jerez y marcó el segundo mejor tiempo. En Barcelona quedó entre los diez primeros.",
+        "Antes ganó la Fórmula 4 Española en 2024. En 2025 ganó la Eurocup-3. Su representación pasó a Bullet Sport Management, los mismos managers de Franco Colapinto. Contó que Colapinto lo recibió por Instagram y por chat. Dijo que se prepara sobre todo en simulador. Tiene un preparador físico remoto y clases de teoría sobre neumáticos y suspensión.",
+        "Colnaghi visitó el autódromo de Buenos Aires y le gustaría correr allí con un F1. Dijo que le gustó el punto de sobrepaso de la penúltima curva. También quiere hacer un show car de Red Bull en la ciudad. Sería como el de David Coulthard en 2008. Es hincha de River por su familia materna. Pasará Navidad y Año Nuevo en Esquel."
+      ],
+      "id": "fon2",
+      "sec": "Fórmula 1",
+      "src": "Infobae",
+      "t": "Colnaghi, el otro argentino: dice que Red Bull no teme subir jóvenes a la F1",
+      "u": "https://www.infobae.com/deportes/2026/12/15/mano-a-mano-con-el-argentino-mattia-colnaghi-red-bull-no-tiene-miedo-en-poner-a-sus-jovenes-en-un-auto-de-formula-1/",
+      "v": "Colnaghi"
+    },
+    {
+      "b": "La china DeepSeek publicó el 14 de diciembre V4.1-Flash-1214, con mejoras en programación, matemática y uso de la computadora. Las cifras son de la propia empresa.",
+      "body": [
+        "DeepSeek presentó el 14 de diciembre una nueva versión de su modelo Flash. Se llama V4.1-Flash-1214 y es de código abierto. Los archivos del modelo están en Hugging Face con licencia MIT, una de las más permisivas.",
+        "La actualización reemplaza a la versión anterior en la web y la app de DeepSeek. También llega al servicio para desarrolladores. Según la empresa, el precio de ese servicio no cambia.",
+        "Las mejoras se miden con pruebas que DeepSeek publicó en su propia ficha técnica. En una prueba de tareas en terminal, el modelo pasó de 39,2 a 61,1 puntos. En otra, de ciencia, subió de 11,3 a 46,5. En un conjunto privado de 65 problemas de matemática avanzada, pasó de 42,7 a 65,7.",
+        "La misma tabla muestra que otros modelos todavía puntúan más alto en algunas pruebas. DeepSeek admite que sigue por detrás de los modelos cerrados más avanzados. Aun así, dice que rinde parecido a modelos abiertos mucho más grandes.",
+        "La empresa también cuenta que el modelo puede pedir varias herramientas a la vez. Así reduce las esperas, con respuestas de largo similar al de la versión anterior. Además, mejoró en tareas largas sobre una computadora y en armar proyectos completos desde cero con pocas instrucciones.",
+        "DeepSeek dice que lo entrenó con chips de Nvidia y de Ascend.",
+        "El lanzamiento llega días después de que trascendiera que DeepSeek evalúa salir a bolsa en Shanghái.",
+        "Por qué importa: DeepSeek sigue publicando modelos abiertos que cualquiera puede descargar y usar. Eso baja el costo de armar asistentes y programas con IA para empresas chicas. El salto que informa la compañía es grande, pero sale de pruebas elegidas por ella misma. Una de ellas es un conjunto privado de problemas que nadie de afuera puede revisar. Falta ver cómo rinde en el uso real."
+      ],
+      "id": "tec0",
+      "sec": "Tecnología",
+      "src": "Hugging Face / DeepSeek",
+      "t": "DeepSeek lanzó una versión más potente de su modelo abierto Flash",
+      "u": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "v": "DeepSeek"
+    },
+    {
+      "b": "La función llega a la app de escritorio de ChatGPT y es solo para usuarios Pro. OpenAI dice que es 17 veces más rápida que su voz actual.",
+      "body": [
+        "OpenAI lanzó Skydive, una función de la app de escritorio de ChatGPT. Permite manejar la computadora con la voz. Según la empresa, es 17 veces más rápida que su función de voz actual.",
+        "Tres ingenieros de OpenAI la mostraron en vivo el lunes. Jugaron a un juego de números, escribieron y dieron formato a un mail y dibujaron un diagrama.",
+        "Hanson Wang, de investigación, dijo que en su modo más veloz hace 300 clics por minuto. Ryan Hileman, de producto e ingeniería, explicó que modelo, red y aplicación deben ser muy rápidos.",
+        "Por ahora es solo para usuarios Pro. Gasta mucho poder de cómputo, y el uso tiene tope. Con el plan de 100 dólares por mes, alcanza para 5 horas semanales. Con el de 500 dólares, para 25 horas. TechCrunch lo describe como una herramienta para usar en ráfagas cortas.",
+        "OpenAI también habló de seguridad. Tomer, ingeniero del área, contó que el sistema revisa en dos etapas. Primero una sonda mira el funcionamiento interno del modelo y marca posibles conductas indebidas. Después, otro sistema de razonamiento las analiza.",
+        "La empresa puso el foco en la accesibilidad. Hileman tiene una afección que le causa dolor intenso en las manos. OpenAI mostró un video de Danny Kurtzman, que edita video con la voz. Kurtzman describió la herramienta como un regalo.",
+        "Skydive se suma a una serie de lanzamientos recientes de OpenAI. La semana pasada presentó GPT-6.3 Astra. A principios de mes llevó los Dots a ChatGPT Plus.",
+        "Por qué importa: hasta ahora, que una IA use la computadora por uno era lento y torpe. OpenAI apuesta a que la voz y la velocidad lo vuelvan práctico para el trabajo diario. Puede ayudar a quien no puede usar bien las manos, como muestra la propia empresa. Pero es solo para quienes pagan los planes más caros y tiene tope de horas semanales. Las cifras de velocidad son de OpenAI y no hay pruebas independientes."
+      ],
+      "id": "tec1",
+      "sec": "Tecnología",
+      "src": "TechCrunch",
+      "t": "OpenAI lanzó Skydive: manejar la computadora hablando, y muy rápido",
+      "u": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "v": "OpenAI"
+    },
+    {
+      "b": "Compite con Muse, de Meta, e Instinct. Está disponible gratis en Estados Unidos, Canadá, Australia y Corea del Sur.",
+      "body": [
+        "Google presentó un nuevo agente dentro de Gemini. Vive en una pestaña llamada \"Agent\" y funciona como una única conversación continua. Recuerda lo hablado antes y se conecta con Gmail, Calendar y Drive.",
+        "Puede investigar y seguir productos, hacer pedidos y revisar los mails. También puede llamar a negocios en nombre del usuario. Consulta si hay stock, cuánto cuesta un servicio o si hay turno. Para esas llamadas usa nuevos modelos de voz de Google.",
+        "Con un solo pedido puede abrir tareas en Gmail, Calendar, Drive, Docs, Sheets y la web. Sigue trabajando con el teléfono bloqueado y manda avisos. El usuario puede cambiar las instrucciones mientras habla.",
+        "Según la página de Google, arma un resumen cada mañana con la agenda y los mails importantes. Durante el día avisa solo cuando algo lo amerita, como un cobro pendiente o un choque de horarios.",
+        "Pide confirmación antes de mandar mensajes, editar el calendario, reservar o pagar. Google recomienda vigilarlo de cerca. Las llamadas a negocios funcionan solo en Estados Unidos, Canadá y Australia. Pagar con Google Pay, solo en Estados Unidos.",
+        "El despliegue empezó para usuarios de 18 años o más con cuentas personales de Google. Va en Android, iOS, web, macOS y Windows. Google dice que está disponible sin costo, aunque puede haber límites y suscripción. Planea sumar más países el año próximo.",
+        "En Estados Unidos, además, hay un conector con Google Messages en Android. Permite resumir chats y redactar y mandar respuestas. Gemini Live suma funciones en más de 70 idiomas. Se le puede mostrar un video en vivo para consultar por objetos.",
+        "La semana pasada Google ya había lanzado los \"Minis\" de Gemini.",
+        "Por qué importa: Google suma a Gemini un asistente que no solo contesta. Hace tareas sobre el mail, la agenda y los archivos. Compite con las propuestas de Meta y otras empresas. TechCrunch señala que la oferta de agentes de Google es confusa, porque hay varios productos parecidos."
+      ],
+      "id": "tec2",
+      "sec": "Tecnología",
+      "src": "TechCrunch / Google",
+      "t": "Google lanzó un agente de Gemini que trabaja solo en tu mail y tu agenda",
+      "u": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+      "v": "Google"
+    },
+    {
+      "b": "La buscadora con IA subió su valuación desde los 20.000 millones de la ronda anterior. No se informó cuánto dinero recaudó.",
+      "body": [
+        "Perplexity cerró una ronda de inversión que la valúa en 35.000 millones de dólares. Lo contó su CEO, Aravind Srinivas, en LinkedIn el lunes. Dijo que tuvo un apoyo \"sustancial\" de Nvidia, el único inversor mencionado.",
+        "No se informó cuánto dinero entró en la ronda. La anterior fue en septiembre de 2025. Fueron 200 millones de dólares, con una valuación de 20.000 millones.",
+        "Srinivas dio además algunas cifras de cierre de año. Las empresas ya aportan el 48% de los ingresos de Perplexity. En lo que va del año, la compañía procesó más de mil billones de unidades de texto. El 74% corresponde a tareas hechas por agentes de IA.",
+        "La empresa se está moviendo hacia el trabajo corporativo. Para eso apuesta a ingenieros que se instalan dentro de los clientes y arman las soluciones a medida.",
+        "TechCrunch recuerda que Perplexity enfrentó dudas este año. El interés por los navegadores con IA había bajado."
+      ],
+      "id": "tec3",
+      "sec": "Tecnología",
+      "src": "TechCrunch",
+      "t": "Perplexity levantó una ronda a 35.000 millones de dólares, con Nvidia",
+      "u": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+      "v": "Negocios"
+    },
+    {
+      "b": "Un conjunto de instrucciones para agentes de programación busca que escriban solo el código necesario. Según un informe del 13 de diciembre, sumó más de 211.000 estrellas.",
+      "body": [
+        "Ponytail es un proyecto de código abierto de un desarrollador que firma como DietrichGebert. Es un conjunto de instrucciones para agentes de IA que programan. Les pide que actúen como \"el programador senior más vago\": escribir solo lo imprescindible.",
+        "Antes de armar algo nuevo, el agente revisa si ya existe una solución. Busca en el proyecto, en las herramientas básicas del lenguaje y en la plataforma. También incluye funciones para revisar código y auditar un proyecto entero. Anota los atajos que tomó y muestra un panel local con costos y tiempos, sobre todo en Claude Code.",
+        "Funciona con varios agentes, entre ellos Claude Code, Codex, Cursor, Copilot, Gemini y OpenCode. Según su página, el soporte de funciones cambia de uno a otro. La licencia es MIT, que permite usarlo y modificarlo libremente.",
+        "El proyecto es muy popular en GitHub. Según un informe del 13 de diciembre, acumulaba 211.274 estrellas. Ese mismo informe le suma 1.323 en el día.",
+        "El autor dice que el método reduce el código un 53%. También baja el tiempo un 41% y el costo un 26%. Son datos de sus propias pruebas: 39 tareas, con cinco repeticiones cada una. La página no muestra una evaluación independiente.",
+        "El proyecto aclara que no recorta la validación, el manejo de errores, la seguridad ni la accesibilidad. También advierte que circulan copias falsas, con archivos que no son del autor.",
+        "Por qué importa: los agentes de programación suelen escribir de más. Eso se paga en tiempo y en costos de uso. Ponytail intenta frenarlo con reglas simples, sin cambiar de herramienta. Le sirve a quien arma automatizaciones con IA y quiere gastar menos en cada tarea. Las mejoras que cuenta salen de pruebas del propio autor y falta verlas confirmadas por terceros."
+      ],
+      "id": "tec4",
+      "sec": "Tecnología",
+      "src": "GitHub",
+      "t": "Ponytail, el proyecto que le pide a la IA que programe menos",
+      "u": "https://github.com/DietrichGebert/ponytail",
+      "v": "Open source"
+    },
+    {
+      "b": "Es el tercero de los proyectos petroleros que YPF lleva al RIGI para el norte de Neuquén. Shell aportaría la mitad del dinero, según fuentes del sector.",
+      "body": [
+        "YPF y Shell presentarán esta semana un proyecto petrolero ante el RIGI. Está en el norte de Vaca Muerta. La inversión estimada llega a USD 23.000 millones. Según fuentes que consultó Infobae, Shell pondría la mitad: USD 11.500 millones.",
+        "El proyecto abarca las áreas Rincón de la Ceniza y La Escalonada. Están en el norte de Neuquén, a unos 50 kilómetros de Rincón de los Sauces. Shell tiene el 45% de las áreas y YPF el 25%. YPF será la operadora. Pluspetrol tiene el 20% y la provincial Gas y Petróleo del Neuquén el 10%.",
+        "El plan prevé perforar 1.150 pozos hasta 2050. Desde 2031 produciría cerca de 110.000 barriles de petróleo por día. Eso equivale al 11% de lo que hoy produce el país. Hacia 2046 sumaría 22 millones de metros cúbicos diarios de gas. Las exportaciones rondarían los USD 3.800 millones por año. Son dólares que entrarían al país.",
+        "Es el último de tres proyectos de YPF en esa zona. Bajo del Toro, con Vista Energy, suma USD 8.729 millones. Narambuena, con Chevron, se presentó el 24 de noviembre y suma USD 11.688 millones. Juntos, según el diario, implican unos USD 44.000 millones en 26 años. Sumarían 2.200 pozos y 270.000 barriles diarios.",
+        "YPF ya tiene ocho proyectos en el régimen, por unos USD 138.000 millones. El más grande es Argentina LNG, para exportar gas licuado desde Río Negro. Suma USD 50.750 millones. Participan la italiana Eni y XRG, brazo inversor de ADNOC, de Abu Dabi.",
+        "También figuran LLL Oil, de USD 25.000 millones, operado solo por YPF. Y el oleoducto VMOS, de USD 2.900 millones. El parque solar El Quemado, en Mendoza, demandó USD 211,6 millones. Fue el primero de los proyectos aprobados que ya funciona.",
+        "Otras empresas de la zona comprometieron casi USD 53.000 millones en petróleo. Son Pluspetrol, Tecpetrol, Chevron y Vista."
+      ],
+      "id": "eco0",
+      "sec": "Economía",
+      "src": "Infobae",
+      "t": "YPF y Shell van por un proyecto de USD 23.000 millones en Vaca Muerta",
+      "u": "https://www.infobae.com/economia/2026/12/14/ypf-y-shell-presentaran-un-rigi-por-usd-23000-millones-como-sera-la-inversion-conjunta/",
+      "v": "Energía"
+    },
+    {
+      "b": "El ministro busca una señal de respaldo de Estados Unidos de cara a las elecciones de 2027. El Banco Central no compró dólares por tercera rueda seguida.",
+      "body": [
+        "Luis Caputo, ministro de Economía, se reúne hoy con Scott Bessent, secretario del Tesoro de Estados Unidos. Será a las 8 de la mañana de Argentina. El lugar es Doral, Florida. Es el cierre del G20. También estará el viceministro José Luis Daza.",
+        "El Gobierno espera una señal de respaldo de Washington para las elecciones del año próximo. En 2025, antes de las legislativas, el Tesoro de EE.UU. anunció una línea de USD 20.000 millones. También compró pesos para aliviar la presión sobre el dólar. La última reunión entre ambos fue en septiembre, en Carolina del Norte. Duró unos 20 minutos.",
+        "El encuentro llega con el riesgo país otra vez cerca de 1.000 puntos. El lunes cerró en 971, su nivel más alto desde el 3 de diciembre. El viernes estaba en 940. En el equipo económico atribuyen la suba a cambios en el escenario internacional. Analistas privados la vinculan con el financiamiento externo que necesita el programa 2026-2027. Caputo lo presentó en julio.",
+        "El Banco Central no compró dólares por tercera rueda consecutiva. Sus reservas brutas están en USD 49.732 millones. El dólar oficial para grandes operaciones cerró el lunes en $1.629. El blue subió $20 y quedó en $1.700. El Gobierno debe pagar unos USD 4.400 millones de deuda el 9 de enero.",
+        "Milei dice tener una “bazuca” de USD 125.000 millones para enfrentar tensiones con el dólar. Incluye la línea de USD 20.000 millones con Estados Unidos. Suma el acuerdo con China y las compras de reservas del Banco Central.",
+        "Hoy el INDEC publica la inflación de noviembre. En la Ciudad de Buenos Aires fue de 1,6%, frente a 1,9% en octubre. Los analistas del REM esperaban 1,8% para todo el país."
+      ],
+      "id": "eco1",
+      "sec": "Economía",
+      "src": "Infobae",
+      "t": "Caputo se reúne hoy con Bessent con el riesgo país cerca de 1.000 puntos",
+      "u": "https://www.infobae.com/economia/2026/12/15/reunion-clave-caputo-tendra-un-mano-a-mano-con-scott-bessent-y-hay-expectativa-por-el-apoyo-de-eeuu-al-gobierno/",
+      "v": "Riesgo país"
+    },
+    {
+      "b": "El Gobierno promulgó la Ley 27.831. Los desalojos serán más rápidos, con reglas nuevas para dueños, inquilinos y ocupantes.",
+      "body": [
+        "El Gobierno promulgó la Ley 27.831, de Inviolabilidad de la Propiedad Privada. Se publicó en el Boletín Oficial el 14 de diciembre. Rige desde el día siguiente. Los cambios en los registros de la propiedad se aplicarán a los 180 días.",
+        "Los desalojos, urbanos y rurales, pasan a juicio sumarísimo. Es un trámite más corto que el ordinario. Pueden demandarse inquilinos, subinquilinos, intrusos y otros ocupantes que deban devolver el inmueble.",
+        "Con intrusos y ocupantes precarios, el juez puede ordenar la entrega inmediata. El juez debe considerar creíble el reclamo. El dueño presenta una caución juratoria, un compromiso jurado. Si el contrato venció o no se paga, el dueño puede pedir la desocupación inmediata. En esos casos solo se aceptan pruebas documentales y pericias.",
+        "Para los inquilinos de vivienda hay reglas puntuales. El dueño debe intimar el pago con al menos diez días corridos. No puede negarse a recibir las llaves. Si lo hace, el inquilino puede depositarlas en la Justicia dentro de diez días hábiles. Desde que se notifica al dueño, deja de deber alquiler.",
+        "También hay sanciones para los propietarios. Si ocultan hechos o documentos para lograr la medida, pagan una multa. Puede llegar a diez veces el último alquiler. Si el reclamo es por deterioro, obras nocivas o cambio de uso, hay inspección. El juez la hace en 72 horas.",
+        "El desalojo podrá hacerse con fuerza pública, allanamiento y apertura de cerraduras. Si hay menores, personas con discapacidad o adultos mayores desamparados, intervienen los organismos de protección. Tienen hasta diez días para buscar un alojamiento transitorio, sin frenar el proceso.",
+        "La ley toca otros temas. Las expropiaciones deberán precisar su finalidad. La indemnización cubrirá el valor de mercado, los daños directos y el lucro cesante comprobado. Los registros aceptarán documentos digitales y tendrán 30 días para calificarlos. Además se restituye la Ley de Tierras Rurales. El Gobierno había buscado flexibilizar la compra de campos por extranjeros.",
+        "El proyecto lo envió el Ejecutivo el 26 de marzo. El Senado le dio media sanción el 7 de agosto. Hubo 37 votos a favor y 33 en contra. Diputados lo aprobó con cambios el 21 de octubre, por 124 a 119. El Senado lo sancionó el 19 de noviembre, por 42 a 26."
+      ],
+      "id": "pol0",
+      "sec": "Política",
+      "src": "Perfil",
+      "t": "Qué cambia con la nueva ley de propiedad privada y desalojos",
+      "u": "https://www.perfil.com/politica/desalojos-que-cambia-con-la-nueva-ley-de-propiedad-privada-para-duenos-inquilinos-y-ocupantes-aDyyj0l68vtx",
+      "v": "Propiedad"
+    },
+    {
+      "b": "El ministro de Gobierno bonaerense dijo que el peronismo no irá dividido. Planteó tres caminos posibles y defendió las PASO.",
+      "body": [
+        "Carlos Bianco, ministro de Gobierno bonaerense, anticipó una candidatura única del peronismo para 2027. Lo dijo en una entrevista con Infobae al Mediodía. No adelantó cómo se resolverán las diferencias internas.",
+        "Planteó tres caminos posibles. Una interna, un acuerdo entre sectores o un dirigente que mida mucho mejor que el resto. Dijo que no duda de que habrá una candidatura unificada.",
+        "Defendió las PASO como un mecanismo institucional probado. Acusó al Gobierno nacional de querer eliminarlas para dificultar la organización de la oposición. Para la provincia de Buenos Aires, dijo, está bien que se mantengan.",
+        "También defendió la gestión de Axel Kicillof. La calificó de transformadora, pese a los recursos limitados. Responsabilizó a Javier Milei por cortar fondos a la provincia. Sobre la reelección de intendentes, dijo que limitarla sería proscriptivo. Agregó que el debate corresponde al Poder Legislativo.",
+        "En seguridad, dijo que las encuestas que vio marcan otra prioridad. La principal preocupación es el ingreso, el empleo y llegar a fin de mes. Dijo que la provincia tiene los índices de delito más bajos de la serie. Calificó de mentira los dichos de Milei sobre la provincia. Preguntó cómo pueden ser bajos los índices nacionales si la provincia estuviera así. Según dijo, explica casi el 50% del total.",
+        "Reclamó que Nación restituya el Fondo de Fortalecimiento Fiscal. Dijo que en diciembre de 2023 se transferían 750 mil millones de pesos para seguridad. Financiaban patrulleros, cámaras y equipamiento de los municipios. El corte integra los ocho reclamos que la provincia presentó ante la Corte Suprema. La provincia creó un fondo propio de 170 mil millones de pesos para los municipios.",
+        "Rechazó flexibilizar la portación de armas para civiles y la llamó una gran locura. Propuso que las policías municipales hagan prevención. El uso de la fuerza, dijo, debe quedar en la Policía bonaerense. Con el Ministerio de Seguridad nacional hay diálogo, dijo, pero la ayuda económica es cero. Defendió el programa Entramados, para adolescentes que cometen una primera infracción. Recordó que la provincia envió patrulleros a Rosario. Pagó el combustible porque Nación dijo no tener presupuesto.",
+        "Días atrás, Sergio Berni había criticado a Kicillof. Y se conoció que Máximo Kirchner analiza ser candidato a gobernador."
+      ],
+      "id": "pol1",
+      "sec": "Política",
+      "src": "Infobae",
+      "t": "Bianco anticipa una candidatura peronista unificada para 2027",
+      "u": "https://www.infobae.com/politica/2026/12/14/carlos-bianco-anticipo-un-acuerdo-electoral-del-peronismo-para-2027-habra-una-candidatura-unificada/",
+      "v": "Peronismo"
+    },
+    {
+      "b": "El memorando abarca inteligencia artificial, energía nuclear y espacio. Se firmó en el marco del G20, donde Milei defendió su política económica.",
+      "body": [
+        "Estados Unidos y Argentina firmaron un memorando de entendimiento llamado Acuerdo de Prosperidad Tecnológica. Lo anunció la Casa Blanca el 14 de diciembre. Lo firmaron en Miami el canciller Pablo Quirno y Michael Kratsios. Kratsios dirige la Oficina de Política Científica y Tecnológica de la Casa Blanca. Kratsios calificó a la Argentina de amigo y socio.",
+        "En energía nuclear, ambos países se comprometen a negociar un nuevo acuerdo de cooperación civil. Debe reemplazar al actual, que vence en octubre de 2027. El texto menciona reactores modulares pequeños. También cadenas de suministro, como uranio y contenedores de transporte. Aclara que cada país respetará la independencia de sus reguladores nucleares.",
+        "También prevé probar tecnologías de petróleo y gas para Vaca Muerta y el gas licuado. Habrá investigación conjunta en cobre y litio. Y desarrollo de minerales del lecho marino en zonas bajo jurisdicción nacional.",
+        "En el área espacial, Argentina reafirma los Acuerdos de Artemisa, que firmó en 2023. El texto menciona satélites, observación de la Tierra y monitoreo de basura orbital. Nombra a Satellogic, empresa argentina que cotiza en Wall Street. Trabaja para áreas del Gobierno estadounidense.",
+        "El memorando incluye acelerar la inteligencia artificial de avanzada en sectores como la minería. El texto la llama superinteligencia. Suma cadenas de suministro confiables para 5G y 6G. Y una posición coordinada para la conferencia mundial de radiocomunicaciones de 2027. Retoma además la Visión de Kioto para la ciencia. Apunta a usar IA en la investigación. También a reforzar programas de talento en ciencia y tecnología.",
+        "Se espera que sirva de base para anuncios de financiamiento del Eximbank estadounidense. Infobae había adelantado el 10 de diciembre un proyecto de Pampa Energía y socios. Es un centro de datos de IA en la Patagonia, por unos USD 10.000 millones. Un tercio lo aportaría Estados Unidos, con financiamiento del Eximbank.",
+        "Milei habló en la cumbre del G20, en Miami, frente a Donald Trump. Defendió su política económica. Dijo que desregular es “liberar al empresario de la persecución estatal”. Presentó a la Argentina como ejemplo por superar las 20.000 desregulaciones.",
+        "Quedó cerca de Trump en la foto de familia. No estaba asegurada una reunión bilateral entre ambos. Hoy Caputo se reúne con el secretario del Tesoro, Scott Bessent."
+      ],
+      "id": "pol2",
+      "sec": "Política",
+      "src": "Infobae",
+      "t": "EE.UU. y Argentina firman un acuerdo de cooperación tecnológica",
+      "u": "https://www.infobae.com/economia/2026/12/14/estados-unidos-anuncio-un-acuerdo-de-cooperacion-tecnologica-con-argentina-ia-energia-nuclear-y-exploracion-espacial/",
+      "v": "Estados Unidos"
+    },
+    {
+      "b": "La ceremonia será el 5 de enero en Brasilia. Según la prensa brasileña, la lista de invitados no incluye a ningún representante del Gobierno argentino.",
+      "body": [
+        "Lula da Silva no invitó a Javier Milei a la asunción de su cuarto mandato. Será el 5 de enero en Brasilia. Lo confirmaron a Infobae fuentes del Gobierno brasileño y allegados a Cristina Kirchner. Según la prensa brasileña, las invitaciones se enviaron por correo electrónico.",
+        "Sí fueron invitados Cristina Kirchner y Máximo Kirchner. También Mauricio Macri, Eduardo Duhalde, Alberto Fernández, Axel Kicillof y Sergio Massa. Cristina Kirchner no podrá viajar, porque cumple prisión domiciliaria por la causa Vialidad. La invitación a Máximo abre la posibilidad de que la represente. No se sabe si aceptará. Hasta ahora nadie confirmó asistencia.",
+        "La relación entre Milei y Lula viene tensa. Según Infobae, Milei respaldó públicamente al rival de Lula durante la campaña. El canciller Pablo Quirno puso en duda la legitimidad del resultado. Brasilia decidió que su embajador en Buenos Aires, Julio Bitelli, no retomara sus funciones. El 4 de diciembre, en la cumbre del Mercosur, evitaron saludarse en la foto oficial. Además cruzaron críticas por las reglas comerciales del bloque.",
+        "Hay un antecedente. En la asunción de Milei, en 2023, Lula envió a su canciller, Mauro Vieira. Jair Bolsonaro, en cambio, viajó a Buenos Aires.",
+        "Macri había felicitado a Lula por su triunfo de octubre. Milei no lo hizo. La prensa brasileña interpreta que la invitación a Macri devuelve ese gesto. Lula visitó a Cristina Kirchner el 3 de julio de 2025, en su departamento porteño. Ese vínculo comenzó en 2003, con Néstor Kirchner en la Presidencia. Lula la respaldó cuando la Corte confirmó su condena, el 10 de junio de 2025. Son seis años de prisión e inhabilitación perpetua. Ella había apoyado a Lula durante su detención, entre 2018 y 2019. La condena a Lula luego fue anulada por el Supremo brasileño.",
+        "Según la prensa brasileña, Lula quiere mantenerse al margen de la interna peronista. Aspira a que el peronismo llegue unificado a las próximas elecciones. Si Máximo Kirchner, Kicillof y Massa aceptan, podrían coincidir los tres en Brasilia.",
+        "Lula y su vicepresidente, Geraldo Alckmin, recibieron los diplomas electorales. Los acreditan por la reelección del 25 de octubre. Según Infobae, es la primera vez que el traspaso es un 5 de enero."
+      ],
+      "id": "lat0",
+      "sec": "Latinoamérica",
+      "src": "Infobae",
+      "t": "Lula excluyó a Milei de su asunción e invitó a Cristina Kirchner, Macri, Kicillof y Massa",
+      "u": "https://www.infobae.com/politica/2026/12/14/fuerte-gesto-de-lula-excluyo-a-milei-de-su-jura-pero-invito-a-cristina-kirchner-macri-kicillof-y-massa/",
+      "v": "Brasil"
+    },
+    {
+      "b": "La fintech argentina ofrece una cuenta para empresas que se conecta con su sistema de gestión. Cobra comisiones desde 0,4% y quiere expandirse por la región.",
+      "body": [
+        "AtomPay es una fintech argentina que automatiza cobranzas, pagos y conciliaciones bancarias para empresas. Ofrece una cuenta que reúne cobros, pagos y saldos. Se conecta con el sistema de gestión de cada compañía. Ese es su principal diferencial.",
+        "A cada cliente o transacción le asigna un alias único. Así identifica cada transferencia. Luego la registra en el sistema de la empresa en tiempo real. Funciona con programas como SAP, Odoo y Oracle NetSuite. También con tiendas online como Tienda Nube, Shopify y WooCommerce.",
+        "La inteligencia artificial resuelve un problema común. Si una transferencia cubre varias facturas y los importes no coinciden, detecta cuáles se pagaron. También proyecta cuándo es más probable que entre cada pago. Se basa en el historial de cada cliente.",
+        "La empresa dice que la conciliación automática reduce más de 90% las tareas manuales. Es un dato de la compañía, no verificado.",
+        "AtomPay cobra comisiones por cobranza desde 0,4%, según el volumen. Los saldos disponibles pueden invertirse en instrumentos financieros y generar rendimientos. Está inscripta en el Banco Central como proveedora de servicios de pago. Según la empresa, eso le abrió la puerta a firmas reacias a otra cuenta bancaria. Tampoco querían cambiar sus procesos.",
+        "Sus clientes son empresas de comercio, industria, distribución, construcción e importación. Apunta sobre todo a las que reciben muchas transferencias. Entre los casos publicados figuran Simmons y la textil Quelana. Simmons cobra con AtomPay en más de 80 locales.",
+        "El equipo viene de varios años de desarrollar soluciones de integración bancaria para pymes. Notó que muchas empresas seguían identificando transferencias y verificando comprobantes a mano. Su cofundador, Nicolás Donzis, dice que los socios son empresarios pyme de tercera generación. La empresa busca consolidarse en Argentina y expandirse a los principales países de Latinoamérica. No informó volumen de operaciones ni financiamiento."
+      ],
+      "id": "sta0",
+      "sec": "Startups",
+      "src": "iProUP / The Startup Journal",
+      "t": "AtomPay usa IA para automatizar cobros y pagos de pymes",
+      "u": "https://www.iproup.com/startups/73928-startup-argentina-permite-automatizar-cobros-y-pagos-con-ia-para-pymes",
+      "v": "Fintech"
+    },
+    {
+      "b": "El fondo del Grupo BIND invirtió en la startup, que financia vehículos a trabajadores de apps sin pedir recibo de sueldo. No se informó el monto.",
+      "body": [
+        "Natan VC, el fondo de capital de riesgo del Grupo BIND, invirtió en Gurpi. No se informó el monto. Además del dinero, la inversión abre la puerta a trabajar con BIND. Hay espacio en seguros, leasing, crédito y servicios bancarios.",
+        "Gurpi es una fintech argentina fundada en 2023. Financia vehículos, sobre todo motos cero kilómetro, a repartidores y conductores de aplicaciones. La dirigen Juan Manuel Manfroni, como CEO, y Tomás Manfroni, como CFO.",
+        "No pide recibo de sueldo. Evalúa a cada solicitante con un sistema propio. Mira su desempeño como trabajador de apps y su capacidad de pago. Financia hasta el 90% del valor del vehículo.",
+        "Según los datos del anuncio, tiene más de 1.700 usuarios activos. Financió 3.500 vehículos. Suma unas 200 unidades nuevas por mes. Opera en la Ciudad de Buenos Aires, Córdoba, Rosario, Mendoza, Tucumán y Mar del Plata.",
+        "Natan VC nació en 2024. Invierte entre USD 50.000 y USD 250.000 en etapas muy tempranas. Analiza unas 150 compañías por año para hacer tres o cuatro inversiones. Su cartera empezó a comienzos de 2025 con la insurtech MeCubro. Incluye también a BoulderTech, Teramot, Autonomy y Rentennials.",
+        "Micaela Bacher, principal del fondo, dijo que el primer criterio para elegir es el equipo. Sobre Gurpi y Fonder dijo que tienen propuestas distintas, con gran potencial de crecimiento. Fonder es otra startup argentina, que automatiza con IA la tesorería de las pymes. Se anunció junto con Gurpi.",
+        "BIND vendió su red de sucursales minoristas a Banco Patagonia. Ahora se concentra en empresas, banca digital e infraestructura financiera para terceros. Invierte en startups que puedan operar sobre su plataforma."
+      ],
+      "id": "sta1",
+      "sec": "Startups",
+      "src": "The Startup Journal",
+      "t": "Gurpi, la fintech de motos para repartidores, suma a Natan VC",
+      "u": "https://www.startupjournal.io/article/gurpi-fintech-motos-repartidores-suma-natan-vc-fondo-bind",
+      "v": "Financiamiento"
+    }
+  ],
+  "orden": [
+    "dep0",
+    "dep1",
+    "dep2",
+    "fon0",
+    "fon1",
+    "fon2",
+    "pol0",
+    "eco1",
+    "tec2",
+    "tec1",
+    "pol2",
+    "tec0",
+    "lat0",
+    "tec4",
+    "eco0",
+    "sta0",
+    "pol1",
+    "tec3",
+    "sta1"
+  ],
+  "secciones": [
+    "Deportes",
+    "Fórmula 1",
+    "Tecnología",
+    "Economía",
+    "Política",
+    "Latinoamérica",
+    "Startups"
+  ],
+  "side": [
+    "fon0",
+    "eco1",
+    "tec2",
+    "pol0"
+  ]
+}
