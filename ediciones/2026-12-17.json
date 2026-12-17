@@ -1,0 +1,468 @@
+{
+  "fecha": "Jueves 17 de diciembre de 2026",
+  "fuentes": "Infobae, Perfil, El Cronista, Cenital, iProUP, The Startup Journal, TechCrunch, Ecosistema Startup, n8n, Anthropic, Claude Code Docs, GitHub, GitStock",
+  "lead": "fon0",
+  "notas": [
+    {
+      "b": "El técnico de Boca opinó sobre el debate de títulos que abrió el presidente de River. Habló desde España, de vacaciones, y también del plantel y de 2027.",
+      "body": [
+        "Rodolfo \"Vasco\" Arruabarrena opinó sobre qué título vale más. Es el tema que enfrenta a Boca y River. Habló con Radio La Red desde Valencia, donde está de vacaciones.",
+        "El debate lo abrió Stéfano Di Carlo, presidente de River. Dijo que el Clausura es el torneo más importante después de la Libertadores. La Sudamericana quedó más atrás en su lista.",
+        "Arruabarrena respondió con su propio contrato. Contó que su contrato, firmado en junio, paga más por la Sudamericana que por el torneo local. Lo tomó como señal de cuánto valora Boca cada copa. Aclaró que a él le da lo mismo. Dijo que eso no le cambia la vida.",
+        "Dijo que está cansado del tema. Opinó que cada uno \"tira agua para su molino\". Según él, cada club valora el torneo que gana.",
+        "Sobre el premio por la Sudamericana, dijo que le reconforta que sean \"15 palos\". Agregó que también es bueno para los jugadores. La nota no aclara moneda ni monto exacto. Bromeó con que el presidente, Juan Román Riquelme, sabe cuándo se paga.",
+        "Destacó el \"tricampeonato\" que Boca logró en 26 días. La nota no dice cuáles son los tres títulos. Otra nota de Infobae cuenta Tabla Anual, Sudamericana y Copa Argentina. Para el técnico, los títulos suman al currículum. Desde el 2 de enero, lo que importa es estar a la altura en 2027.",
+        "Contó que felicitó a Leonardo Ponzio, el técnico de River, por el Clausura: \"Es lo que corresponde\". También elogió a Leandro Paredes. Lo llamó \"líder positivo\". Dijo que es el mejor jugador que dirigió, por encima de Gago y Tevez.",
+        "En esta entrevista no habló de refuerzos ni de bajas. Esas decisiones las comparte con Riquelme, con quien se comunica a través de Diego Markic. Entre las bajas previstas están Marchesín y Romero, que no renuevan. La pretemporada arranca el 2 de enero."
+      ],
+      "id": "dep0",
+      "sec": "Deportes",
+      "src": "Infobae",
+      "t": "Arruabarrena: en su contrato, la Sudamericana paga más que el torneo local",
+      "u": "https://www.infobae.com/deportes/2026/12/17/arruabarrena-se-metio-en-la-polemica-entre-boca-y-river-por-el-valor-de-los-titulos-los-premios-por-la-sudamericana-son-mejores/",
+      "v": "Boca"
+    },
+    {
+      "b": "Ninguno de los cedidos que regresan entraría en principio al plantel de 2027. Ayrton Costa se operó y llegaría justo a la pretemporada.",
+      "body": [
+        "Riquelme y Arruabarrena ordenan el plantel para 2027. Se toman tiempo hasta la pretemporada, que arranca el sábado 2 de enero. En principio, ninguno de los jugadores que vuelven de préstamo se quedaría.",
+        "Entre las bajas figuran Agustín Marchesín y Ángel Romero, que no renuevan. Nicolás Figal y Milton Giménez no serán tenidos en cuenta. Williams Alarcón también fue declarado prescindible.",
+        "El caso más movido es el de Lucas Blondel, que juega en Huracán. Argentinos Juniors lo quiere, y Boca pretende a Francisco Álvarez, de ese club. Podría haber un intercambio. Huracán no comprará su pase, pero buscaría renovar el préstamo.",
+        "Mateo Mendía, de Platense, tiene ofertas de Independiente del Valle. Jabes Saralegui no seguirá en Tigre, e Independiente Rivadavia pidió condiciones. Renzo Giampaoli vuelve de Gimnasia, que no usará la opción de compra. Gonzalo Maroni y Gabriel Vega podrían irse de forma definitiva.",
+        "Gabriel Aranda, Román Rodríguez, Julián Carrasco y Lucas Brochero tampoco entrarían en los planes. El arquero Ramiro García queda libre el 31 de diciembre.",
+        "Hay una baja médica. Ayrton Costa, defensor de 27 años, se operó de pubalgia el martes 15. Según el cuerpo médico, tardaría unos 25 días. Otras versiones hablan de entre dos y cuatro semanas. Se sumaría a los trabajos grupales en la segunda semana de pretemporada.",
+        "Podría perderse la primera fecha del Apertura, hacia el 24 de enero. El debut oficial es en la Copa Argentina, el 20 de enero. Rival a confirmar.",
+        "Para reforzar, Boca mira tres puestos: marcador central, mediocampista por derecha y extremo derecho. Ya se supo del interés en Álvarez, Galarza y Palacios. Además, cinco juveniles fueron citados para el 2 de enero.",
+        "Todavía no hay presupuesto informado para el mercado."
+      ],
+      "id": "dep1",
+      "sec": "Deportes",
+      "src": "Infobae",
+      "t": "Boca define quiénes se van, quiénes vuelven de préstamo y a quién busca",
+      "u": "https://www.infobae.com/deportes/2026/12/16/la-decision-de-boca-juniors-con-los-futbolistas-que-vuelven-de-los-prestamos-en-otros-clubes/",
+      "v": "Boca"
+    },
+    {
+      "b": "La FIFA aprobó cómo repartirá los cupos. La Argentina ya está adentro como anfitriona del centenario.",
+      "body": [
+        "El Consejo de la FIFA se reunió en Doha. Aprobó el reglamento de la clasificación al Mundial 2030. También definió el reparto de cupos y el formato de un repechaje. Serán 48 selecciones: 46 directas y dos por repechaje.",
+        "Seis ya están adentro por ser anfitrionas. Marruecos, Portugal y España juegan el torneo central. Argentina, Paraguay y Uruguay reciben partidos del centenario.",
+        "El reparto directo es este: Europa 16, África 9, Asia 8, Conmebol 6, Concacaf 6 y Oceanía 1. Los seis lugares de Conmebol incluyen a los tres anfitriones sudamericanos.",
+        "Quedan entonces tres cupos directos para Brasil, Colombia, Perú, Chile, Ecuador, Bolivia y Venezuela. Además, Conmebol tiene dos lugares en el repechaje. Así llega a ocho selecciones en el mejor caso. Alejandro Domínguez, presidente de Conmebol, lo llamó \"histórico\". Según la nota, la región recibió \"media plaza más\".",
+        "El repechaje reúne a ocho equipos en una sede única, en marzo de 2030. Se ordenan según el ranking de la FIFA y juegan en dos vías. En ninguna puede haber dos equipos de la misma confederación. Clasifican dos. Los ocho lugares se reparten así: Conmebol 2, África 2, y uno para Europa, Asia, Concacaf y Oceanía.",
+        "Hay un cambio para los grupos de clasificación. El ranking de la FIFA reemplaza al sorteo como último criterio de desempate.",
+        "Montevideo, Buenos Aires y Asunción recibirán al menos tres partidos conmemorativos. Es un homenaje al Mundial de 1930, jugado en Uruguay. Las notas no informan fechas de las eliminatorias. Tampoco aclaran si los anfitriones las juegan. La FIFA habló de un formato flexible para cada confederación."
+      ],
+      "id": "dep2",
+      "sec": "Deportes",
+      "src": "Infobae",
+      "t": "Mundial 2030: Sudamérica podría tener hasta ocho selecciones",
+      "u": "https://www.infobae.com/deportes/2026/12/16/fifa-confirmo-como-repartira-las-plazas-entre-las-federaciones-para-el-mundial-2030-y-anuncio-un-cambio-clave-para-clasificar-al-certamen/",
+      "v": "Mundial 2030"
+    },
+    {
+      "b": "El sitio inglés destacó picos de buen nivel, pero criticó errores y sanciones. Gasly, su compañero en Alpine, quedó 11°.",
+      "body": [
+        "El medio especializado The Race armó su ranking de los 25 pilotos de 2026. Franco Colapinto quedó en el puesto 18. Opinó un panel de siete periodistas, entre ellos Edd Straw y Mark Hughes.",
+        "Solo se midió el rendimiento de este año. Pesaron la velocidad, los errores y el manejo de la carrera. También contó la comparación con el compañero.",
+        "En el campeonato real, Colapinto terminó 12° con 35 puntos. Quedó tres por delante de Arvid Lindblad y 21 por detrás de Pierre Gasly. Fue su mejor temporada, y la primera en que corrió todas las carreras.",
+        "The Race dice que Colapinto tuvo buenos momentos y sumó puntos en nueve carreras. Le faltó regularidad. Muchos fines de semana se arruinaron por errores o sanciones.",
+        "Lo más costoso fue un bloqueo de ruedas en un reinicio en Bakú. Sacó de carrera a Gasly y a Lando Norris. También le restaron las infracciones con bandera amarilla en Barcelona y México.",
+        "Superó a Gasly en clasificación solo cinco veces. La diferencia media fue de algo menos de dos décimas. Para 2027, el medio le pide repetir más seguido el nivel de Miami y de Madrid.",
+        "Arriba quedaron Max Verstappen, Kimi Antonelli y Lando Norris. Antonelli fue campeón con diez victorias. Siguieron Lewis Hamilton, con su primera victoria en Ferrari, y Charles Leclerc. Alonso fue 8°, pese a sumar solo 7 puntos. The Race valoró lo que sacó de un auto lento. Gasly quedó 11°, Carlos Sainz 12° y Checo Pérez 17°. Cerraron Yuki Tsunoda, Lance Stroll y Rafael Camara."
+      ],
+      "id": "fon0",
+      "sec": "Fórmula 1",
+      "src": "Infobae",
+      "t": "The Race ubicó a Colapinto 18° entre 25 pilotos de la temporada",
+      "u": "https://www.infobae.com/deportes/2026/12/16/la-insolita-posicion-de-franco-colapinto-en-el-ranking-de-los-mejores-pilotos-de-la-f1-que-elaboro-un-medio-ingles/",
+      "v": "Colapinto"
+    },
+    {
+      "b": "Los nombres salen de reportes de prensa italiana. Lo confirmado es la salida de Vasseur y el rol interino de Vigna.",
+      "body": [
+        "Lo confirmado: Frédéric Vasseur dejó Ferrari con efecto inmediato, tras cuatro años como jefe. El anuncio fue el 14 de diciembre. Ferrari habló de \"motivos personales\". Benedetto Vigna, el consejero delegado, quedó como interino. Se abrió la búsqueda de un sucesor.",
+        "Sobre Lewis Hamilton, hay una versión sin confirmar. El medio italiano AutoRacer dice que Vasseur estaba muy decepcionado por sus declaraciones públicas. Ni Ferrari, ni Vasseur, ni Hamilton lo confirmaron.",
+        "Sí hay hechos documentados. En Abu Dhabi, Vasseur dijo que Hamilton no es director técnico ni jefe de estrategia. Hamilton explicó que quería usar soluciones probadas en el simulador. Además, hubo choques con Leclerc en México y Las Vegas.",
+        "Los candidatos que circulan son Christian Horner, Massimo Rivola, Antonello Coletta y Jérôme d'Ambrosio. Casi todo sobre Horner viene del diario Corriere dello Sport.",
+        "Según ese diario, Horner tendría el respeto del presidente, John Elkann. También el apoyo del vicepresidente, Piero Ferrari. Estaría disponible de inmediato. El alemán Ralf Schumacher dijo, sin pruebas, que Hamilton querría a Horner.",
+        "Infobae enumera siete factores en contra. Hay viejos desencuentros con Hamilton. Pediría autonomía, algo que choca con el modelo de Vigna. Vigna no lo respaldaría, y Coletta ya quedó como supervisor deportivo. Un libro suyo, publicado en septiembre, usó la marca Ferrari y molestó adentro. Ferrari no quiere cerrarle la puerta a Verstappen. Y pesa un caso por conducta inapropiada con una empleada de Red Bull, ya resuelto.",
+        "Rivola, hoy en Aprilia, fue directivo en Ferrari entre 2009 y 2016. Ya almorzó con Piero Ferrari, que prefiere una solución italiana. Tendría una reunión con Elkann este domingo.",
+        "Ferrari no gana un título de F1 desde 2008. En 2027 se cumplen 20 años del último de pilotos. Leclerc es muy amigo de Vasseur. Vasseur ya había dirigido a Hamilton en las categorías previas a la F1.",
+        "Hamilton y Leclerc despidieron a Vasseur en redes. Al día siguiente coincidieron en Maranello, en el simulador.",
+        "Vigna no dio nombres. Dijo que Ferrari necesita liderazgo y no grandes nombres."
+      ],
+      "id": "fon1",
+      "sec": "Fórmula 1",
+      "src": "Infobae",
+      "t": "Ferrari busca jefe de equipo: Horner suena, pero hay dudas y nada es oficial",
+      "u": "https://www.infobae.com/deportes/2026/12/16/la-historia-detras-de-la-posible-llegada-de-christian-horner-como-jefe-de-ferrari-en-la-f1-los-siete-factores-determinantes/",
+      "v": "Ferrari"
+    },
+    {
+      "autor": "Emiliano Libman",
+      "b": "Para Emiliano Libman, la recompra que prepara el Gobierno solo conviene si la Argentina paga todo. Dice que el riesgo país muestra que eso no está asegurado.",
+      "body": [
+        "Libman parte de la recompra que prepara el Gobierno. Se haría con un préstamo garantizado por el BID. Lo aseguraría la DFC, una agencia de Estados Unidos. Con esa plata se comprarían bonos que cotizan muy por debajo de su valor nominal. Para Libman, eso es apostar a que el mercado se equivoca. Lo ve curioso en un gobierno que confía en los precios.",
+        "Lo explica con un ejemplo. Un acreedor tiene un pagaré de 100 pesos. El mercado lo valúa en 25. El deudor debe 600 en total a seis acreedores, todos con pagarés de 25. Con 150 pesos se recompran tres pagarés a 50. La deuda nominal baja de 600 a 300. Pero el valor de mercado sigue en 150, porque los tres restantes suben a 50. Si el deudor paga todo, parece buen negocio. Si quiebra, los que vendieron ganaron.",
+        "Repasa antecedentes. En 1988 Bolivia debía unos 670 millones de dólares a bancos. El mercado los valuaba en 6 centavos por dólar, unos 40 millones. Recompró 308 millones a 11 centavos. Usó 34 millones, en buena parte donados. La deuda nominal bajó a 362 millones, pero valía igual unos 40 millones. Según Libman, Bolivia redujo su deuda real en unos 400.000 dólares. La diferencia se la llevaron los bancos.",
+        "Admite que una recompra puede tener sentido. Por ejemplo, si baja el riesgo de default o integra un paquete financiero más amplio. O si funciona como señal de voluntad de pago. Es un desastre si se recompra y después no se paga. Costa de Marfil recompró deuda bancaria en 1998 a 24 centavos por dólar. Hubo un golpe de Estado en 1999. En 2000 dejó de pagar los bonos restantes.",
+        "Del megacanje de 2001 recuerda las comisiones. Los bancos organizadores cobraron unos 140 millones de dólares. Terminó en default seis meses después. Que sea buen negocio para los bancos le parece muy grave.",
+        "Luego pasa a las cuentas oficiales. Los bonos valen menos que su precio original. Entonces cada dólar pagado retira más de un dólar de capital. Los defensores comparan lo que rinden los bonos con lo que cuesta el préstamo. Concluyen que conviene. Libman marca el supuesto escondido: que la Argentina pagará con certeza. Si fuera así, el bono no estaría tan barato.",
+        "Eso choca con el discurso oficial. Si el riesgo país refleja el \"riesgo kuka\", el pago no está asegurado. Depende de que en 2027 no gane alguien que no quiera pagar. Entonces la recompra deja de ser una señal. Pasa a ser una apuesta sobre una elección.",
+        "Libman sostiene que la Argentina ya hizo algo parecido en 2018. El préstamo del FMI fue de unos 57.000 millones de dólares. Se desembolsaron cerca de 45.000. Con eso Macri pagó vencimientos y rescató letras en manos de fondos extranjeros. También facilitó la salida de capitales. En 2019 los bonos colapsaron. En 2020 hubo reestructuración con quita. La deuda con el FMI no se tocó. Sigue en unos 57.000 millones, un tercio de la cartera. A más deuda no reestructurable, mayor quita para los bonistas privados.",
+        "Su conclusión es cauta. Si el Gobierno acierta y se paga todo, el Tesoro ahorraría algunos cientos de millones. Pero sería una apuesta contra el mercado. Se financia con deuda no reestructurable. Y parte de la ganancia queda para los bonistas. Estas ingenierías compran tiempo a precio alto, sin reducir seguro el riesgo. El problema de fondo, dice, es que faltan dólares y no hay programa financiero claro. Si 2027 estuviera resuelto, el riesgo país bajaría solo. Sin eso, una recompra puede salir cara."
+      ],
+      "donde": "Rollover, newsletter de Cenital, 16 de diciembre",
+      "id": "ana0",
+      "sec": "Análisis",
+      "src": "Cenital",
+      "t": "Libman: recomprar deuda es apostar a que el mercado se equivoca",
+      "u": "https://cenital.com/la-recompra-de-deuda-o-de-como-decirle-al-mercado-que-se-equivoca/",
+      "v": "Newsletter"
+    },
+    {
+      "autor": "Emmanuel Álvarez Agis",
+      "b": "Emmanuel Álvarez Agis dice que Caputo intenta no devaluar antes de 2027 y que él haría lo mismo. Para él, la elección será sobre la economía.",
+      "body": [
+        "Según la nota de El Cronista, Álvarez Agis habló en Gelatina el martes 15. La nota no dice quién lo entrevistó.",
+        "Para Álvarez Agis, Luis Caputo hace todo lo posible por no devaluar. Si él estuviera en su lugar, haría lo mismo. Aclara que no avala el plan. Es una lectura electoral, según la nota. Si el objetivo es ganar, cualquier corrección sale cara antes de la campaña.",
+        "Su advertencia central: un gobierno pierde si el dólar se vuelve inestable. Dijo: \"Yo estoy seguro de que un gobierno pierde si el dólar es un barrilete\". Y agrega que pasa aunque la economía crezca 6%.",
+        "Describe dos salidas que se le reclaman a Caputo. La primera es la del mercado. Más ajuste y devaluación, para que el Banco Central junte dólares y garantice la deuda. Eso traería unos ocho meses de recesión e inflación, advierte. La segunda es la de la sociedad. Poner más pesos en la calle para reactivar. Según él, los bonistas temerían que no haya dólares para cobrar. Subiría el riesgo país. Crecerían las expectativas de devaluación.",
+        "Sostiene que el Gobierno dependía de que Estados Unidos confirmara el rescate. Critica que el oficialismo apoye sus expectativas en esa ayuda. Dice que no se corrige lo que llevó a pedir ayuda.",
+        "Sobre 2027, dice que los modelos de voto económico fallan desde principios de siglo. La excepción es cuando la elección gira en torno a la economía. Cree que esta vez será así.",
+        "Duda de que bajar la inflación del 150% al 30% compense el costo social. Menciona unas 330.000 personas sin trabajo y la caída del poder adquisitivo. De Milei dice que la economía no lo ayuda. No sabe si lo hunde. Marca otra diferencia con las legislativas de 2025. Entonces los datos respaldaban el relato de que lo peor había pasado. Ahora, advierte, cada semana estás peor que la anterior.",
+        "Contexto de El Cronista, no de Álvarez Agis: el oficial pasó de $1500 a $1640. El paralelo llegó a $1700. El Gobierno vendió dólar futuro e intervino en el dólar financiero. Mostró respaldo externo: un crédito del Banco Mundial por 6000 millones de dólares. También activó el swap con China por 5500 millones. Tras una reunión Caputo–Bessent, se renovó el swap con EE.UU. por 20.000 millones."
+      ],
+      "donde": "programa Gelatina, martes 15 de diciembre",
+      "id": "ana1",
+      "sec": "Análisis",
+      "src": "El Cronista",
+      "t": "Álvarez Agis: un gobierno pierde si el dólar se descontrola, aunque la economía crezca",
+      "u": "https://www.cronista.com/economia-politica/la-advertencia-de-alvarez-agis-a-milei-en-ano-electoral-si-el-dolar-es-un-barrilete/",
+      "v": "Entrevista",
+      "via": "una nota de El Cronista"
+    },
+    {
+      "b": "El acceso es limitado: lo usan solo unas pocas organizaciones elegidas. Google dice que sus socios hallaron más de 100 fallas desconocidas en 48 horas.",
+      "body": [
+        "Google presentó Titanium el miércoles 16 de diciembre. Es el primer modelo de la empresa pensado específicamente para ciberseguridad.",
+        "El lanzamiento es limitado. Lo reciben unas pocas organizaciones socias. Forman parte de un programa llamado Fairwind.",
+        "Google sumó a ese programa un nivel nuevo, Fairwind Beacon. Está enfocado en defender infraestructura crítica y en pruebas de seguridad especializadas. Participan gobiernos seleccionados, equipos que simulan ataques y operadores de infraestructura.",
+        "Según Google, Titanium cubre siete tareas. Busca fallas en programas y las aprovecha para probar defensas. También hace pruebas de intrusión y corrige errores. Además desarma programas maliciosos para entenderlos. Asiste a equipos de seguridad y prueba otras IA.",
+        "La empresa cuenta un resultado concreto. Compartió el modelo con cinco investigadores y grupos de investigación en ciberseguridad. En 48 horas encontraron más de 100 fallas desconocidas, de día cero. Estaban en sistemas críticos de internet. Google no nombró a esos socios.",
+        "Google también afirma que Titanium supera a modelos rivales. Entre ellos, GPT Astra, de OpenAI, y Claude Fable, de Anthropic. Lo dice sobre tres pruebas del sector. Son mediciones de la propia empresa y el artículo no las verifica.",
+        "Titanium llega después de Gemini 4 Carbon, lanzado a fines de octubre. Ese modelo no es específico de ciberseguridad, aunque tiene capacidades mejoradas en esa área.",
+        "El artículo menciona un clima de preocupación. Las autoridades temen una nueva ola de ciberataques automatizados. Hubo incidentes recientes con herramientas de hackeo asistidas por IA. No reporta críticas puntuales a Titanium.",
+        "Por qué importa: Es la primera vez que Google lanza un modelo hecho solo para seguridad informática. Hasta ahora, esas capacidades venían dentro de modelos generales, como Gemini 4 Carbon. Por ahora sirve a gobiernos, equipos de pruebas y operadores de infraestructura. No es para el público. La misma clase de herramienta puede usarse para atacar, y las autoridades ya muestran preocupación. Los resultados y las comparaciones son de Google y no tienen verificación externa."
+      ],
+      "id": "tec0",
+      "sec": "Tecnología",
+      "src": "TechCrunch",
+      "t": "Google lanza Titanium, su primer modelo dedicado a ciberseguridad",
+      "u": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+      "v": "Ciberseguridad"
+    },
+    {
+      "b": "La herramienta de n8n llega en beta a los planes Enterprise y Business instalados en servidores propios. Enterprise en la nube llegaría en el primer trimestre de 2027.",
+      "body": [
+        "n8n Assistant permite describir un proceso con palabras y recibir la automatización armada. Planifica el flujo, lo construye, lo ejecuta y corrige los errores. Todo pasa en una misma conversación.",
+        "El 16 de diciembre n8n anunció la beta pública para empresas. Alcanza a los planes Enterprise y Business instalados en servidores propios. Enterprise en la nube está previsto para el primer trimestre de 2027.",
+        "La herramienta ya existía: se presentó en septiembre. Casi la mitad de los usuarios nuevos de Cloud la usa en su primera semana. Lo dice n8n. La documentación de n8n también la lista para Cloud Starter y Pro. Allí hay una cuota mensual de créditos. Menciona además las ediciones Community instaladas en servidor propio. El anuncio de la beta no nombra esos planes.",
+        "En Enterprise viene desactivada. La activan los dueños y administradores de la instancia. Los administradores definen qué acciones piden aprobación, como usar una credencial o activar un flujo. Lo que un administrador bloquea sigue bloqueado, aunque quien arma el flujo apruebe el plan. El código que escribe corre aislado del servidor.",
+        "Durante la beta, n8n no cobra por el Assistant. El cliente trae su clave de un proveedor de IA, como Anthropic, OpenAI o Google. Le paga directo a ese proveedor. Solo se gasta al armar el flujo. Los pasos sin IA no suman gasto al ejecutarse. El precio puede cambiar cuando salga de la beta.",
+        "Los datos viajan al proveedor elegido, con las reglas de ocultamiento de la empresa aplicadas. Hace falta la versión 3.6.0 de n8n o una posterior. n8n le asigna un estado de preparación empresarial limitada. Hay capacidades todavía en expansión.",
+        "Por qué importa: Según XDA Developers, el constructor anterior pedía licencia y corría solo en la nube. Estaba atado a modelos de Anthropic. La beta para servidores propios permite elegir el proveedor de IA. Le sirve a equipos sin perfil técnico. Pueden automatizar procesos sin armar cada paso. Hay dudas. El propio n8n habla de preparación limitada. El precio final no está definido. Los datos salen hacia el proveedor de modelo."
+      ],
+      "id": "tec1",
+      "sec": "Tecnología",
+      "src": "Ecosistema Startup / n8n",
+      "t": "n8n Assistant: describís el proceso y arma la automatización",
+      "u": "https://ecosistemastartup.com/n8n-assistant-llega-a-enterprise-con-gobernanza-de-ia/",
+      "v": "Automatización"
+    },
+    {
+      "b": "Según Anthropic, la red buscaba sumar extranjeros al ejército ruso en la guerra de Ucrania. La versión es de la propia empresa.",
+      "body": [
+        "Anthropic informó que frenó una operación que usaba Claude para reclutar extranjeros con engaños. Según la empresa, el objetivo era enviarlos al ejército ruso, en la guerra de Ucrania. El informe salió el 15 de diciembre. La versión es de Anthropic. Según el texto, OpenAI y Meta publicaron informes coordinados sobre el mismo caso.",
+        "Todo empezó en septiembre. Los sistemas automáticos de Anthropic marcaron una cuenta que violaba las reglas de uso. Llevaba unos tres meses y medio activa. El equipo de amenazas descubrió que era una de al menos 12 cuentas. Pertenecían a una red mayor.",
+        "La red tenía al menos 52 personas. Según Anthropic, actuaba detrás de una empresa de software de fachada, registrada en Moscú: Skala Technologies. Anthropic la identifica como GTG-23003.",
+        "Las víctimas eran trabajadores en situación económica frágil. Venían de países como Zimbabue, Congo, Ecuador, Eswatini y Botsuana. Eran al menos diez más. Les ofrecían empleos sin combate, como conductor, plomero o técnico. Prometían unos 15.000 dólares iniciales y unos 2.500 al mes.",
+        "Según los registros de la red, el pago no se pensaba cumplir. Los reclutas terminarían como soldados de primera línea. Datos de Meta indican que los avisos circulaban en sus redes y en Telegram. Los responsables se hacían pasar por reclutadores, agencias de visas y empleadores privados.",
+        "Claude funcionaba como oficina administrativa de la operación. Ayudó a armar sistemas de gestión de contactos. Redactó guiones en inglés, francés y español. También preparó reportes. También intervino en planes de viaje y en una red de sitios de noticias falsos. Claude rechazó otros pedidos, como falsificar documentos.",
+        "Anthropic reconstruyó las cifras de septiembre. Unas 190 personas entraron al proceso de reclutamiento. Al menos 61 fueron tramitadas para visa. Al menos 15 llegaron a Rusia. Una quedó registrada como enlistada.",
+        "La empresa bloqueó las cuentas identificadas. Creó métodos nuevos de detección, que ya frenaron otras cuentas de los mismos actores. Armó una política y un proceso de revisión específicos para el reclutamiento engañoso. Compartió indicadores con gobiernos y otras plataformas. Meta eliminó la red y bloqueó cuentas asociadas de WhatsApp.",
+        "Anthropic avisó a una organización de investigación y a grupos de derechos humanos. No contactó directamente a las personas afectadas. Dice que no pudo confirmar si se pagaron los montos que la red planeaba cobrar. Tampoco si los reclutas recibieron sus salarios, ni si hubo sobornos: vio planificación, pero no pruebas de pago."
+      ],
+      "id": "tec2",
+      "sec": "Tecnología",
+      "src": "Anthropic",
+      "t": "Anthropic frenó una operación que usaba Claude para reclutar gente con engaños",
+      "u": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "v": "Seguridad"
+    },
+    {
+      "b": "Las versiones 2.1.347 y 2.1.348 suman una prueba de revisiones automáticas, el pase de la sesión a la app de escritorio y avisos de aprobación.",
+      "body": [
+        "Claude Code, el asistente de programación de Anthropic, tuvo dos versiones esta semana: la 2.1.347 y la 2.1.348. El registro oficial de cambios las fecha el 14 y el 15 de diciembre. Releasebot, un sitio que sigue estas novedades, las registró el 15 y el 16.",
+        "Una novedad es una prueba de revisiones automáticas con trabajos anteriores. Es una herramienta nueva, en beta para planes pagos. Permite probar la revisión automática de código sobre cambios propuestos en el pasado. Así se ve si modificar las instrucciones de revisión mejora los resultados.",
+        "Otra novedad es pasar la sesión a la app de escritorio. Un comando nuevo copia la conversación a Claude Desktop. Pregunta antes de hacerlo. Sirve a quien inicia sesión con una clave de API. También a quien usa una cuenta de desarrollador, llamada Console.",
+        "La tercera es un freno para no borrar la carpeta personal. Claude se niega a borrar esa carpeta, el disco o una carpeta clave del sistema. Vale en Mac y Linux. Hay excepciones, como los servidores que corren tareas automáticas.",
+        "La versión 2.1.348 llevó la protección a Windows. Ahí la cobertura es parcial: no alcanza a todas las formas de dar la orden.",
+        "La cuarta es la aprobación de acciones bloqueadas. En modo automático, Claude frena las acciones que considera riesgosas. Ahora, cuando se detiene, aparece un aviso para permitirlas. Se puede autorizar siempre o solo esa vez. La 2.1.348 permite autorizar varias órdenes juntas para toda la sesión.",
+        "La 2.1.347 trae además cambios que obligan a ajustar configuraciones. Suma unas 62 correcciones de errores. La 2.1.348 suma 72.",
+        "Por qué importa: Estas versiones apuntan a dos problemas: errores costosos y exceso de permisos. El freno evita que una orden equivocada borre la carpeta personal. El aviso de aprobación permite destrabar una acción sin cortar el trabajo. El probador de revisiones sirve a equipos que revisan código con IA. Tiene límites: la protección no cubre todos los casos, sobre todo en Windows."
+      ],
+      "id": "tec3",
+      "sec": "Tecnología",
+      "src": "Claude Code Docs / Releasebot",
+      "t": "Claude Code: freno para no borrar la carpeta personal y más control de permisos",
+      "u": "https://code.claude.com/docs/en/changelog",
+      "v": "Claude Code"
+    },
+    {
+      "b": "El proyecto de Vectorize.io suma 73.237 estrellas en GitHub, 7.709 en una semana. Los resultados que publica son propios.",
+      "body": [
+        "Hindsight es un sistema de memoria para agentes de IA. Lo hace Vectorize.io y tiene licencia MIT. Según su README, busca agentes que aprendan, no solo que recuerden.",
+        "Crece rápido. El ranking semanal de GitStock del 14 de diciembre lo ubica en el puesto 14. Tenía 73.237 estrellas en total y 7.709 ganadas en esa semana.",
+        "Guarda varios tipos de memoria. Hay hechos del mundo, experiencias del propio agente y observaciones. Las observaciones son creencias que se consolidan a partir de muchas memorias. Se refinan con el tiempo, en lugar de pisarse.",
+        "Al consultar, busca por cuatro vías a la vez: significado, palabras clave, relaciones y fechas. Después combina los resultados. También puede analizar sus memorias para responder preguntas que piden razonar.",
+        "Permite separar memorias por usuario, agente o proyecto. Incluye una función que detecta datos sensibles, como claves y datos personales. Los oculta o los bloquea.",
+        "Según el README, tiene más de 60 integraciones. Entre ellas, Claude Code, Codex y Cursor. También herramientas sin código, como n8n y Zapier, y apps como ChatGPT. Se puede instalar por cuenta propia o usar su servicio en la nube.",
+        "Sirve para chatbots personalizados. También para agentes tipo empleado que cambian según la devolución que reciben. El propio README admite que puede ser excesivo para flujos simples, como los de n8n.",
+        "El proyecto dice tener el mejor desempeño en LongMemEval, una prueba de memoria para agentes. Los resultados los publica el propio equipo. El README afirma que Virginia Tech (Sanghani Center) y The Washington Post reprodujeron sus datos. También sostiene que las cifras de los rivales son autoinformadas. Esa verificación no se pudo confirmar por separado. Hay un artículo científico publicado.",
+        "Por qué importa: Hindsight propone una memoria que se reorganiza con lo que el agente vive. No solo archiva datos. Es abierto y de licencia permisiva, así que pueden usarlo equipos chicos. Su crecimiento de casi 7.700 estrellas en una semana muestra interés. La comparación con otros sistemas sale del propio proyecto. La reproducción independiente que cita no se pudo confirmar. Además, el README advierte que puede ser demasiado para tareas simples."
+      ],
+      "id": "tec4",
+      "sec": "Tecnología",
+      "src": "GitHub / GitStock",
+      "t": "Hindsight: memoria para agentes de IA que aprende de lo que hace",
+      "u": "https://github.com/hindsightai/hindsight",
+      "v": "Open source"
+    },
+    {
+      "b": "El Indec confirmó el segundo trimestre seguido de baja. La inversión fue lo más golpeado, y Caputo descartó medidas expansivas.",
+      "body": [
+        "El Indec confirmó el miércoles 16 que el PBI cayó 1,6% en el tercer trimestre. Es el período de julio a septiembre. La comparación es con el segundo trimestre, sin efecto estacional. Es la segunda caída consecutiva: recesión técnica.",
+        "Frente al tercer trimestre de 2025, la baja fue de 1,3%. En los primeros nueve meses del año, la actividad todavía acumula una suba de 1%. El dato salió 0,2 puntos mejor que lo previsto en el relevamiento del Banco Central.",
+        "Septiembre ya había mostrado un rebote de 1,1% frente a agosto. Lo informó el Indec el 24 de noviembre. No alcanzó para evitar la caída del trimestre.",
+        "Lo más golpeado fue la inversión. Cayó 4,1% frente al trimestre anterior y 11,3% frente a un año atrás. La compra de maquinaria y equipo bajó 16,1% interanual. La baja incluye equipos de transporte.",
+        "El consumo privado subió 0,9% frente al trimestre anterior. Sigue 0,8% por debajo de un año atrás. El consumo público creció 0,2% trimestral y cayó 3,9% interanual. Para la consultora Outlier, el consumo recuperó parte de la caída previa. Según esa firma, lo central del informe fue la inversión.",
+        "La industria cayó 3,7% interanual y fue la que más restó. También bajaron el sistema financiero, el comercio y el transporte con comunicaciones. Crecieron la minería, la pesca y hoteles y restaurantes. La construcción quedó sin cambios frente a un año atrás.",
+        "Luis Caputo respondió en X. Cuestionó a quienes piden medidas expansivas, como emitir dinero o lanzar un “plan platita” para asegurar las elecciones. Dijo que el Gobierno no lo hará. Escribió que no fueron “a ganar una elección”, sino a gobernar bien. También elogió a Javier Milei por no abandonar sus convicciones.",
+        "El relevamiento de noviembre del Banco Central proyecta 1,5% de crecimiento en el cuarto trimestre. Para todo 2026, prevé una suba de 0,6% del PBI."
+      ],
+      "id": "eco0",
+      "sec": "Economía",
+      "src": "Infobae / El Cronista",
+      "t": "La economía cayó 1,6% en el tercer trimestre y entró en recesión técnica",
+      "u": "https://www.infobae.com/economia/2026/12/16/que-dijo-caputo-tras-la-confirmacion-oficial-de-la-recesion-tecnica-del-tercer-trimestre/",
+      "v": "Recesión"
+    },
+    {
+      "b": "La inflación de ese mes fue de 2,2%. En lo que va del año, los sueldos del sector privado quedaron un punto por debajo de los precios.",
+      "body": [
+        "Los salarios de los trabajadores registrados subieron 2,1% en octubre, según el Indec. La inflación de ese mes fue de 2,2%. Los sueldos formales perdieron por una décima.",
+        "El sector privado y el estatal tuvieron la misma suba: 2,1% cada uno. Dentro del Estado, hubo diferencias. Los empleados del Gobierno nacional aumentaron 1,8% y perdieron 0,3 puntos contra los precios. Los de las provincias subieron 2,1%, igual que el promedio.",
+        "De enero a octubre, la inflación acumulada fue de 26,3%. Los asalariados formales, en conjunto, subieron 26,4%. Quedaron apenas por encima de los precios.",
+        "El resultado cambia según el sector. El privado registrado acumula 25,3%, un punto por debajo de la inflación. Los estatales acumulan 28,7%, 2,4 puntos por encima.",
+        "La inflación de noviembre fue de 1,5%, la más baja del año. El Indec la publicó el martes 15. Los salarios de noviembre todavía no se conocen."
+      ],
+      "id": "eco1",
+      "sec": "Economía",
+      "src": "Infobae",
+      "t": "Los salarios registrados subieron 2,1% en octubre y perdieron contra la inflación",
+      "u": "https://www.infobae.com/economia/2026/12/16/los-salarios-registrados-aumentaron-21-en-octubre-y-perdieron-contra-la-inflacion/",
+      "v": "Salarios"
+    },
+    {
+      "b": "El nuevo Código Fiscal 2027 lo habilita, pero falta que la AGIP, el organismo recaudador porteño, lo reglamente. Todavía no se cobra.",
+      "body": [
+        "La Legislatura porteña sancionó el Código Fiscal 2027, la Ley 7019. Entra en vigencia cuando se publique en el Boletín Oficial.",
+        "La norma permite a la AGIP, el organismo recaudador porteño, exigir Ingresos Brutos. Es por servicios digitales. Alcanza a los prestados desde el exterior. También a los prestados por no residentes.",
+        "Para cobrarlo, la AGIP podrá designar como responsable a quien contrata el servicio. Ese responsable responde con su propio patrimonio. El artículo 12 permite asignar la obligación a contratante, usuario, pagador y otras figuras.",
+        "Según la especialista Aldana Fernández, probablemente se designe a empresas contratantes, bancos y tarjetas. Explica que ese pago es único y definitivo.",
+        "Son servicios digitales los que se prestan por Internet y están casi automatizados. La nota menciona streaming, suscripciones, licencias de software, almacenamiento en la nube y publicidad digital. También plataformas de intermediación, asesoramiento profesional y asistencia técnica.",
+        "El servicio quedaría gravado si produce efectos económicos en la Ciudad. Hay varios indicadores. Entre ellos, transacciones con usuarios porteños, dominio .ar, IP o geolocalización en CABA. También suscripciones de entretenimiento audiovisual.",
+        "Falta la reglamentación de la AGIP. Deberá definir condiciones, formas y plazos de liquidación, y quiénes serán los responsables.",
+        "Fernández advierte que no toda contratación del exterior quedará alcanzada. Tampoco toda empresa deberá pagar el impuesto por cuenta del proveedor. La nota de iProUP no informa alícuotas. Tampoco confirma un tratamiento específico para Netflix o ChatGPT."
+      ],
+      "id": "eco2",
+      "sec": "Economía",
+      "src": "iProUP",
+      "t": "CABA podrá cobrar Ingresos Brutos a servicios digitales del exterior",
+      "u": "https://www.iproup.com/finanzas/73987-netflix-betsson-chatgpt-bajo-nuevo-riesgo-impositivo-caba",
+      "v": "Impuestos"
+    },
+    {
+      "b": "La votación fue 139 a 113. Según Infobae y Perfil, la ley ya tenía media sanción del Senado y quedó sancionada.",
+      "body": [
+        "Diputados aprobó el miércoles 16 la reforma electoral impulsada por La Libertad Avanza. Hubo 139 votos a favor, 113 en contra y una abstención. El proyecto venía con media sanción del Senado. Según Infobae y Perfil, queda convertido en ley. Ninguna nota informa la promulgación.",
+        "El cambio central es la suspensión de las PASO para las presidenciales de 2027. Cada partido elegirá candidatos por sus propios mecanismos internos. Las primarias siguen previstas para elecciones posteriores. Eso podría cambiar si el Congreso vuelve a modificar la ley.",
+        "Para el votante cambia la Boleta Única. Se agrega un casillero de lista completa. Con una sola marca se vota a todos los candidatos de un partido. Las provincias que voten el mismo día podrán sumar sus cargos locales. Irán en la misma boleta.",
+        "También se derogan prohibiciones del día de la elección. Se podrán hacer espectáculos y actividades deportivas, y abrir comercios que venden alcohol. Con Ficha Limpia, quedan inhabilitados quienes tengan condena por delito doloso confirmada en segunda instancia.",
+        "En campañas, los espacios gratuitos en radio y TV bajan del 5% al 2,5%. La publicidad ya no depende de los plazos formales de campaña. Se eliminan los topes de gastos. El tope de aportes privados sube del 2% al 35% del gasto total. Solo será obligatorio el debate previo a un balotaje.",
+        "Los partidos deberán tener presencia en 10 distritos y afiliados equivalentes al 0,1% del padrón. Se habilita la afiliación digital.",
+        "Votó a favor La Libertad Avanza. Tuvo apoyo mayoritario de PRO, UCR, Provincias Unidas y MID. En contra votaron Unión por la Patria, el Frente de Izquierda y la Coalición Cívica. También parte de Provincias Unidas. Álvaro González (PRO), tres misioneros y dos del MID rechazaron los artículos de las PASO.",
+        "Giselle Castelnuovo, de LLA, dijo que las PASO “no se han utilizado como se pretendía”. El oficialismo argumentó que generaban internas y turbulencia económica, como en 2019. Maximiliano Ferraro (Coalición Cívica) habló de “oportunismo y especulación electoral pornográfica”. Miguel Ángel Pichetto sostuvo que la norma busca debilitar a la oposición.",
+        "Según Perfil, el oficialismo ve una ventaja en que la oposición pierda una instancia ordenadora. Ese diario agrega que el peronismo quería mantener las PASO. Ahora deberá buscar otra forma de definir candidatos."
+      ],
+      "id": "pol0",
+      "sec": "Política",
+      "src": "Infobae / Perfil",
+      "t": "Diputados aprobó la reforma electoral y no habrá PASO en 2027",
+      "u": "https://www.infobae.com/politica/2026/12/16/diputados-aprobo-la-reforma-politica-y-no-habra-paso-en-las-elecciones-presidenciales-de-2027/",
+      "v": "Reforma electoral"
+    },
+    {
+      "b": "La central obrera cumplirá un cese de cuatro horas, de 10 a 14. Los gremios están divididos y ATE hará un paro propio de 24 horas.",
+      "body": [
+        "La CGT hará el lunes 21 de diciembre un cese de tareas de cuatro horas. Será de 10 a 14, con asambleas y sin movilización. El 3 de diciembre, su Consejo Directivo eligió esta modalidad. Reemplaza al que sería el quinto paro general contra el Gobierno de Javier Milei.",
+        "Según Infobae, el formato busca evitar descuentos salariales y sanciones por afectar servicios esenciales. Juan Carlos Schmid, de la CATT, dijo que la medida es necesaria. Habló de defender derechos laborales y criticó las desregulaciones.",
+        "Los colectivos funcionan con normalidad. La UTA no adhiere. Se retiró del Consejo Directivo de la CGT, aunque sigue afiliada. Su líder, Roberto Fernández, calificó la medida de “una payasada”.",
+        "Los vuelos son el servicio más afectado. Los gremios APLA y Aeronavegantes anticiparon que no habrá vuelos de 10 a 14. Rige para todo el país. Ese día, ATE hace un paro de 24 horas. En la ANAC solo quedarían garantizados los vuelos sanitarios y de Estado.",
+        "Los trenes siguen sin definición. La Unión Ferroviaria, La Fraternidad y otros dos gremios evalúan si adhieren. La Asociación Bancaria adhiere con asambleas de 13 a 17 en la Ciudad. No habrá atención presencial en esa franja.",
+        "El paro nacional de ATE incluye la administración nacional, provincial y municipal. Habrá guardias mínimas en hospitales y solo emergencias en PAMI y ANSES. Se verán afectados Migraciones, controles del Senasa, controladores aéreos y la CNRT. También se afecta la recolección de residuos. Para las escuelas, la nota solo menciona a los auxiliares.",
+        "Más de 30 sindicatos alineados con Luis Barrionuevo no adhieren. Piden un paro de 24 horas y calificaron la medida de “gesto testimonial”. Cristian Jerónimo, de la CGT, dijo que las medidas serán progresivas. Podrían escalar a un paro nacional.",
+        "La nota no informa una respuesta oficial al paro. Sí señala que el Gobierno busca retomar el diálogo antes de fin de año. La ministra Sandra Pettovello recibirá a la CGT el martes 29 de diciembre."
+      ],
+      "id": "pol1",
+      "sec": "Política",
+      "src": "Infobae",
+      "t": "Paro de la CGT el lunes 21: hay colectivos, pero no vuelos de 10 a 14",
+      "u": "https://www.infobae.com/politica/2026/12/17/paro-de-la-cgt-el-lunes-habra-colectivos-pero-los-vuelos-administracion-publica-y-recoleccion-de-basura-estaran-afectados/",
+      "v": "Paro de la CGT"
+    },
+    {
+      "b": "La Justicia Federal investiga presuntas coimas en el organismo. En Diputados, el oficialismo frenó el pedido para crear una comisión investigadora.",
+      "body": [
+        "Maximiliano Kruger, jefe administrativo del PAMI de Santa Cruz, murió el 10 de diciembre. Fue en Río Gallegos. Un día antes hubo un allanamiento en las oficinas del organismo. Perfil indica que no se estableció relación entre ambos hechos. La Justicia investiga la muerte por separado.",
+        "El miércoles 16, la Justicia Federal allanó dos lugares en Río Gallegos. Son la casa y la inmobiliaria de Rodrigo Kirchner. Es hijo de Carlos y sobrino de Néstor. La inmobiliaria se llama ARKSA. Lo ordenó el juez Claudio Vázquez, a pedido del fiscal interino Julio Zárate. Lo ejecuta Prefectura. La orden incluye secuestrar celulares, computadoras y otros dispositivos.",
+        "La causa investiga un presunto direccionamiento de contrataciones y un presunto pago de coimas. Según Infobae, un proveedor declaró que Rodrigo Kirchner pidió un pago para Kruger. Sería de entre $1 y $1,2 millones. Serviría para destrabar el cobro de un trabajo de $6,8 millones. El pedido constaría en un audio y en chats incorporados al expediente.",
+        "La causa nació de una denuncia de Adriana Pernochi, extrabajadora del área de Compras. Según Perfil, Pernochi denuncia pedidos de retornos a proveedores y contratos direccionados. También denuncia exigencias de incorporar militantes de La Libertad Avanza. Dice que sufrió hostigamiento. Amplió la denuncia el 4 de diciembre con audios, correos y conversaciones.",
+        "Infobae no incluye declaraciones de Rodrigo Kirchner ni de sus abogados. Tampoco informa imputaciones ni detenciones.",
+        "El miércoles 16, en Diputados, el oficialismo frenó una comisión investigadora pedida por Esteban Paulón. La votación fue 127 a 119. No alcanzó los dos tercios necesarios para tratarla. La Libertad Avanza contó con apoyo de sectores del PRO y la UCR. Un pedido de informes de Romina del Plá tuvo 118 votos a favor. Hubo 123 en contra.",
+        "El diputado Jairo Guzmán dirigía el PAMI santacruceño y había designado a Kruger. Habló de una “operación política” contra el oficialismo. Tras la muerte, pidió explicaciones al asesor presidencial Santiago Caputo. Rodolfo Aguiar, de ATE, reclamó que se esclarezcan las denuncias. El PAMI intervino la sede de Santa Cruz. Amplió el sumario administrativo a todos sus trabajadores."
+      ],
+      "id": "pol2",
+      "sec": "Política",
+      "src": "Infobae / Perfil",
+      "t": "Allanaron la casa y la inmobiliaria de Rodrigo Kirchner por el caso PAMI de Santa Cruz",
+      "u": "https://www.infobae.com/politica/2026/12/16/pami-de-santa-cruz-la-justicia-federal-allana-el-domicilio-y-la-inmobiliaria-de-rodrigo-kirchner/",
+      "v": "PAMI"
+    },
+    {
+      "b": "El Supremo avaló la Ley de Dosimetría, que cambia cómo se suman las penas por delitos contra el orden democrático. No hay amnistía y el alcance para Bolsonaro no está definido.",
+      "body": [
+        "El Supremo Tribunal Federal de Brasil declaró constitucional la Ley de Dosimetría, por mayoría. La votación fue virtual. Duró cerca de dos semanas y terminó en la madrugada del miércoles 16 de diciembre. Algunos jueces hicieron objeciones parciales. Se centraron en la progresión de régimen y la acumulación de penas.",
+        "El Congreso aprobó la ley en diciembre de 2025. Lula da Silva la vetó, pero el Congreso la promulgó en mayo.",
+        "La norma cambia el castigo cuando varios delitos democráticos ocurren juntos. Son delitos contra el orden democrático, en un mismo contexto. El juez aplica la pena del delito más grave. Suma un aumento menor por los demás. Se mantiene la exigencia de cumplir una sexta parte de la pena para ciertos beneficios. También permite seguir la condena en arresto domiciliario, si se cumplen las condiciones judiciales.",
+        "El fallo no anuló sentencias, no eliminó delitos y no concedió amnistía. Alexandre de Moraes, relator de las causas golpistas, rechazó que sea una “amnistía encubierta”. Dijo que Bolsonaro y su entorno intentaron subvertir el orden constitucional.",
+        "Jair Bolsonaro tiene 71 años. En septiembre de 2025 fue condenado a 27 años de prisión. Lideró una organización que buscó impedir la asunción de Lula tras las elecciones de 2022. Cumple la pena en arresto domiciliario por razones de salud.",
+        "Según el debate, el régimen cerrado pasaría de unos siete años a poco más de dos. Es uno de los escenarios posibles. La defensa sostiene que la condena total podría bajar a 22 años. Con eso, saldría del régimen cerrado en unos tres años. Nada de esto está decidido.",
+        "La ley también alcanza a otros condenados. Unas 1.500 personas fueron condenadas por los hechos de Brasilia. Más de 400 recibieron penas de prisión. Unas 455 con prisión efectiva podrían pedir reducciones. Entre los condenados figuran los exministros Walter Braga Netto, Paulo Nogueira y Anderson Torres.",
+        "Los tribunales deberán revisar los cálculos de cada condena antes de definir cualquier reducción. Desde el 16 de diciembre, los acusados pueden iniciar los trámites para pedir esa revisión."
+      ],
+      "id": "lat0",
+      "sec": "Latinoamérica",
+      "src": "Infobae",
+      "t": "La Corte Suprema de Brasil validó una ley que podría reducir la pena de Bolsonaro",
+      "u": "https://www.infobae.com/america/america-latina/2026/12/16/la-corte-suprema-de-brasil-valido-una-ley-que-podria-reducir-la-pena-de-jair-bolsonaro/",
+      "v": "Brasil"
+    },
+    {
+      "b": "El Banco Central aprobó a Mercado Pago el 1 de diciembre. Ualá, Cocos, Revolut y Lemon se mueven, pero obtener la licencia exige capital, tiempo y escala.",
+      "body": [
+        "El Banco Central aprobó el 1 de diciembre que Mercado Pago opere como banco. El trámite empezó en mayo de 2025 y llevó año y medio. Según iProUP, es la primera licencia desde cero desde julio de 2020. Aquella fue Openbank, del Santander.",
+        "Mercado Pago tiene más de 25 millones de usuarios activos en el país. La transición durará de 9 a 12 meses, según Juan Martín de la Serna. Es el presidente de Mercado Libre Argentina. El lanzamiento completo podría llegar entre septiembre y diciembre de 2027.",
+        "Ser banco permitiría ofrecer cuenta sueldo, cobro de jubilaciones y préstamos con la plata de los depósitos. Por ahora, las billeteras solo prestan con fondos del mercado de capitales. O con deuda bancaria. La acreditación de sueldos se discutió en la reforma laboral, pero se eliminó del proyecto.",
+        "Otras firmas ya se movieron. Ualá compró Wilobank. Cocos cerró en junio la compra de Banco Voii. Revolut recibió en septiembre el visto bueno del Banco Central para quedarse con Banco Cetelem. Lemon lo está evaluando: su CFO, Maximiliano Raimondi, dijo “estamos pensando ciertamente”.",
+        "eToro firmó el 4 de noviembre un acuerdo para comprar LB Finanzas. La operación aún no se concretó. La decisión sobre pedir licencia pasaría a eToro.",
+        "No todas podrán seguir ese camino. Ignacio Carballo, de RFI Global, dice que tramitar la licencia es caro y exige capital. Prevé que la pidan “las más grandes, no todas”. Hay 63 licencias bancarias en el país, según Ualá.",
+        "La Cámara Argentina Fintech cita datos del sector. El 91% de las fintech prevé consolidación. Solo el 18% factura más de US$20 millones. La mediana de ingresos es de US$1,8 millones. Su directivo Mariano Biocca dice que una firma puede especializarse, sin convertirse en banco. Pierpaolo Barbieri, de Ualá, sostiene que “tiene que haber más bancos”."
+      ],
+      "id": "sta0",
+      "sec": "Startups",
+      "src": "iProUP",
+      "t": "Más billeteras miran la licencia bancaria tras el OK a Mercado Pago, pero no todas podrán",
+      "u": "https://www.iproup.com/finanzas/73948-mercado-pago-banco-billeteras-fintech-licencia-desafios-freno-diciembre-2027",
+      "v": "Fintech"
+    },
+    {
+      "b": "Viatik, Givy y Cheaf adaptan negocios que ya funcionan en otros países. Operan con entre 1 y 50 personas y se apoyan en automatización.",
+      "body": [
+        "Una nota de El Cronista del 15 de diciembre describe una nueva generación de startups. Tienen equipos de entre 1 y 50 personas y usan automatización e IA. Toman modelos probados en Estados Unidos o Europa y los adaptan al usuario local. Su ventaja, según la nota, es leer las costumbres de acá.",
+        "Viatik organiza viajes compartidos de larga distancia. Es uruguaya y también opera en Argentina. Detectó grupos de Facebook y WhatsApp que ya coordinaban viajes, como Río Cuarto–Córdoba. Los convirtió en app, con perfiles validados y calificaciones. Tiene más de 400.000 usuarios registrados y más de US$600.000 en ventas brutas en 2026. En octubre cerró una ronda de US$600.000.",
+        "Su equipo es de seis personas. Su CEO, Renzo Costanzo, dice que hace tres años habrían necesitado 20 a 25 personas.",
+        "Givy alquila objetos entre particulares y tiene un solo integrante: su fundador, Bruno Rodríguez. La idea surgió cuando no pudo pedirle un taladro a un vecino. Arrancó con una inversión de unos $300.000. El primer alquiler entre desconocidos fue un taladro en la Ciudad. Ocurrió tres meses después del lanzamiento.",
+        "Verifica a los usuarios con biometría, domicilio y Mercado Pago. Pide un video del estado del objeto al entregarlo y al devolverlo. Ofrece protección propia de hasta $400.000 por rotura o robo. En febrero planea lanzar Givy Industrial, para alquilar maquinaria de obra. Empezaría en Bahía Blanca y seguiría en Neuquén.",
+        "Cheaf vende “bolsas sorpresa” con excedentes de comida de comercios, con descuentos de 50% a 70%. Nació en México en 2020, de la mano del francés Kim Durand, ex Uber Eats. Llegó a Chile, Argentina y Colombia. En Argentina empezó en enero de 2025.",
+        "En los cuatro países suma más de 7 millones de usuarios y 3.000 comercios. Rescató casi 15 millones de kilos de comida. Su equipo es de 49 personas. Usa IA para armar las cajas. Un agente llamado Sofía resuelve la mayoría de las consultas. Su desafío cultural es que muchas personas mayores asocian el descuento con mal estado."
+      ],
+      "id": "sta1",
+      "sec": "Startups",
+      "src": "El Cronista",
+      "t": "La nueva camada de startups argentinas: equipos chicos, IA y modelos probados afuera",
+      "u": "https://www.cronista.com/infotechnology/entreprenerds/la-nueva-generacion-de-startups-que-opera-en-la-argentina-equipos-reducidos-ia-y-modelos-de-negocios-probados-en-el-exterior/",
+      "v": "Nueva generación"
+    },
+    {
+      "b": "La fintech argentina de infraestructura para tarjetas tiene más de 175 clientes. Los plazos de su ranking de comparación son de la propia empresa.",
+      "body": [
+        "Pomelo superó los US$100 millones de ingresos anualizados. Es una fintech argentina que ofrece infraestructura para emitir y procesar tarjetas. Lo logró cinco años después de su lanzamiento, en 2021. Lo informó The Startup Journal el 15 de diciembre. Es una columna de opinión de Pedro Rodríguez Chiantore.",
+        "Más de 175 bancos, fintechs y empresas operan sus tarjetas sobre su plataforma. La nota menciona a Santander, BBVA, Bancolombia, Western Union, Rappi, Kavak y Binance. Opera en ocho mercados de América Latina. Tiene clientes en más de 15 países y emite tarjetas en 185.",
+        "La empresa difundió un ranking de 26 fintechs. Están ordenadas por el tiempo que tardaron en llegar a US$100 millones anualizados. Pomelo aparece en el puesto 12, con cinco años, igual que Coinbase. Revolut y Nubank tardaron cuatro años. PayPal, Ramp, Brex y Flex, tres. La nota aclara que los plazos son de la compañía y varios son aproximados.",
+        "Desde su lanzamiento, Pomelo recaudó más de US$160 millones. Entre sus inversores están Kaszek, Insight Partners, Index Ventures, Monashees y Endeavor Catalyst. La última ronda fue una Serie C de US$55 millones, en enero. La coliderearon Kaszek e Insight Partners.",
+        "Los fundadores son Gastón Irigoyen (CEO), Hernán Corral (COO) y Juan Fantoni (CCO). Irigoyen y Corral vienen de Naranja X, y Fantoni de Mastercard. En noviembre se sumó como CFO Martín Zanella, ex Naranja X y dLocal.",
+        "Ofrece una tarjeta global en dólares o stablecoins. También gestiona con IA los reclamos por pagos desconocidos. Para 2027 planea lanzar pagos en tiempo real con tecnología propia. También quiere ampliar los pagos iniciados por agentes de IA. Pasaría de más de 300 empleados a unos 350.",
+        "Irigoyen dice que Pomelo es “infraestructura central para el sistema financiero de América Latina”."
+      ],
+      "id": "sta2",
+      "sec": "Startups",
+      "src": "The Startup Journal",
+      "t": "Pomelo superó los US$100 millones de ingresos anualizados a cinco años de su lanzamiento",
+      "u": "https://www.startupjournal.io/article/pomelo-100-millones-ingresos-anualizados-cinco-anos",
+      "v": "Pomelo"
+    }
+  ],
+  "orden": [
+    "dep0",
+    "dep1",
+    "dep2",
+    "fon0",
+    "fon1",
+    "ana1",
+    "ana0",
+    "pol0",
+    "eco0",
+    "tec1",
+    "pol1",
+    "eco2",
+    "tec3",
+    "eco1",
+    "tec2",
+    "sta0",
+    "tec4",
+    "pol2",
+    "tec0",
+    "sta1",
+    "lat0",
+    "sta2"
+  ],
+  "secciones": [
+    "Deportes",
+    "Fórmula 1",
+    "Análisis",
+    "Tecnología",
+    "Economía",
+    "Política",
+    "Latinoamérica",
+    "Startups"
+  ],
+  "side": [
+    "pol0",
+    "eco0",
+    "tec1",
+    "dep0"
+  ]
+}
