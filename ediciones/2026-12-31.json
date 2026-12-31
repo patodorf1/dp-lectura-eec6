@@ -1,0 +1,442 @@
+{
+  "fecha": "Jueves 31 de diciembre de 2026",
+  "fuentes": "Infobae, La Política Online, Perfil, Ámbito, MDZ, Yo Xeneize, Grande Prêmio, Cenital, The Next Web, The Decoder, TechCrunch, Fast Company, AWS, Hugging Face, iProUP, Ecosistema Startup",
+  "lead": "fon0",
+  "notas": [
+    {
+      "b": "Arruabarrena quiere un zaguero, un extremo derecho y un lateral izquierdo. El plantel vuelve el 2 de enero y todavía no hay ninguno.",
+      "body": [
+        "Rodolfo Arruabarrena tiene claro dónde quiere sumar jugadores. Pide un zaguero central, un extremo por derecha y competencia en el lateral izquierdo. Boca negocia por los tres puestos, pero todavía no cerró ninguno. El plantel vuelve a entrenar el 2 de enero. El equipo llega a este mercado después de ganar tres títulos en 25 días.",
+        "El nombre más cercano es Mateo Del Blanco, lateral izquierdo de 23 años. El club quiere traerlo a préstamo desde Racing de Estrasburgo, con opción de compra. Los franceses aceptan cederlo, pero piden que esa opción sea importante. Según Yo Xeneize, Boca buscaba enviar este miércoles su primera propuesta formal.",
+        "Del Blanco llegó a Francia en julio y jugó apenas seis partidos. El jugador prefiere volver al país para ponerse la camiseta de Boca. Sin embargo, Corinthians de Brasil también se metió en la pelea. La idea del técnico es darle un competidor a Lautaro Blanco. Hoy el principal relevo en ese sector es Malcom Braida.",
+        "En la defensa, el apuntado es Francisco Álvarez, de Argentinos Juniors. Tiene 26 años y en 2026 fue titular en 36 partidos. Boca ofreció algo más de 3 millones de dólares. Argentinos pide cerca de 6 millones, según Infobae. Para achicar la diferencia se habló de sumar jugadores a la operación. Aparecen los nombres de Saralegui, Figal y Blondel, aunque todavía no hay acuerdo.",
+        "La negociación por Tiago Palacios, el extremo que juega en Estudiantes, se enfrió. Boca ofreció 4 millones de dólares brutos y el club platense pretende cerca de 5. Además, quiere incluir a Milton Giménez, algo que en Boca rechazan.",
+        "El mánager de Estudiantes, Agustín Alayes, dejó la puerta abierta para más adelante. También avisó que hay una posibilidad desde Turquía. Palacios marcó 9 goles en 34 partidos y tiene contrato hasta diciembre de 2027. El Panathinaikos de Grecia sigue al jugador. En Boca podrían retomar las charlas en enero.",
+        "Hay además un cuarto nombre, el volante Matías Galarza, de Talleres, con un trámite trabado. En septiembre, el club cordobés rechazó 4 millones de dólares por el 80% del pase. También pesa una deuda pendiente ligada a Cristian Pavón. Si nada cambia, su llegada podría pasar a mitad de año."
+      ],
+      "id": "dep0",
+      "sec": "Deportes",
+      "src": "Yo Xeneize / Infobae",
+      "t": "Boca busca tres refuerzos y la pretemporada ya está encima",
+      "u": "https://yoxeneize.com/2026/12/30/riquelme-apura-blanco-pero-otro-club-metio-pelea-quieren/",
+      "v": "Boca"
+    },
+    {
+      "b": "El equipo local es el primer rival confirmado para la fecha FIFA de marzo. La AFA busca cerrar a los otros dos participantes en enero.",
+      "body": [
+        "La Selección ya tiene destino para su primera presentación de 2027. Jugará un cuadrangular amistoso en Japón durante la fecha FIFA de marzo. El equipo local es el primer rival confirmado. Japón ocupa el puesto 17 del ranking FIFA. La AFA venía gestionando amistosos en Asia, y este es el primer avance concreto.",
+        "El torneo tendrá dos partidos iniciales y una final entre los ganadores. Argentina enfrentaría a Japón en uno de esos primeros cruces. Si gana, jugará la definición contra el vencedor del otro encuentro. El equipo de Lionel Scaloni tendría así al menos dos partidos en la ventana.",
+        "Todavía faltan varios datos. No se informaron la ciudad, el estadio ni los días exactos. Tampoco se conocen los otros dos seleccionados que completarán el cuadro. La AFA negocia y espera definirlos durante enero.",
+        "Hay además otras propuestas sobre la mesa. Australia ofreció recibir a la Argentina en Perth o en Brisbane. Esa alternativa sigue en negociación y no está confirmada. La AFA también recibió tres ofertas de otras sedes de Asia. Las evaluará en enero para definir escenarios y rivales.",
+        "La elección de Asia tiene una explicación de calendario. En marzo, varias selecciones europeas juegan la Nations League. Eso reduce mucho las posibilidades de conseguir amistosos contra rivales de Europa.",
+        "También hay un costado comercial. El interés en Oriente por la Selección creció tras el título en Qatar 2022. La AFA renovó su acuerdo con la empresa Southgilmore para organizar otros tres amistosos. Esos partidos se jugarían en China y en otros puntos de Asia. El proyecto estaba previsto para 2026 y quedó postergado. Por ahora no tiene fechas ni sedes anunciadas.",
+        "En las negociaciones participó además la firma Zhongfu Sports. Claudio Tapia, presidente de la AFA, destacó el alcance internacional del equipo. Sostuvo que la renovación fortalecerá el vínculo con los hinchas asiáticos. Liu Wei, titular de Southgilmore, dijo que busca una relación de largo plazo. La idea es que vaya más allá de los próximos partidos.",
+        "El próximo paso será cerrar rivales y condiciones del cuadrangular. Con eso se conocerá el calendario completo de la primera gira del año."
+      ],
+      "id": "dep1",
+      "sec": "Deportes",
+      "src": "Ámbito / Cba24n",
+      "t": "La Selección arranca 2027 en Japón con un cuadrangular",
+      "u": "https://www.ambito.com/deportes/la-seleccion-argentina-abrira-2027-japon-jugara-un-cuadrangular-y-busca-cerrar-otra-gira-asia-n6360971",
+      "v": "Selección"
+    },
+    {
+      "b": "El defensor de 18 años tenía interesados para salir a préstamo. Seguirá en el plantel profesional y hará la pretemporada con Arruabarrena.",
+      "body": [
+        "En plena ola de préstamos, Boca resolvió quedarse con Matías Satas. Varios equipos habían preguntado por él para llevarlo a préstamo. Sin embargo, el club decidió no dejarlo salir. El juvenil se sumará el 2 de enero a la pretemporada en el Boca Predio.",
+        "Satas es marcador central y también puede jugar como lateral izquierdo. Nació en Morón, pertenece a la categoría 2008 y mide 1,85. Llegó a Boca a los 9 años desde el Club 77 de Castelar. Tiene contrato hasta diciembre de 2029. Fernando Gago ya lo había llevado a la pretemporada de enero de 2025.",
+        "Su recorrido en Primera recién empieza. Subió desde la Reserva a mediados de año, cuando las lesiones complicaron al plantel. En el Clausura fue titular contra Gimnasia de Mendoza y jugó 63 minutos. Después entró 23 minutos ante Central Córdoba de Santiago del Estero. En total suma 86 minutos.",
+        "En las juveniles, en cambio, ya tiene un camino largo. Fue capitán en las inferiores de Boca y también con la camiseta argentina. Integró el equipo de Diego Placente en el Mundial Sub 17 de Qatar 2025. Ese plantel llegó hasta los octavos de final. En 2026 capitaneó a la Sub 19 en los Juegos Suramericanos de Rosario. Argentina perdió la final por penales ante Paraguay. Afuera también lo miran. En 2025, el diario inglés The Guardian lo destacó. Lo incluyó entre los 60 mejores talentos jóvenes del mundo.",
+        "En el plantel tendrá que pelear por un lugar. En su zona aparecen Facundo Herrera, Marco Pellegrino, Ayrton Costa, Lautaro Blanco y Malcom Braida. Para el cuerpo técnico es, por ahora, una pieza de recambio.",
+        "Satas no será el único joven en la preparación. Estarán Dylan Gorosito, Lautaro Di Lollo, Milton Delgado y Tomás Aranda. Se suman Leonel Flores y Rodrigo Bacidalupe. También fueron convocados juveniles como Franco Pérez, Kevin Ferreira y Mateo Sánchez.",
+        "Otros chicos tomaron el camino contrario. Joaquín Ruiz se va a préstamo a Godoy Cruz. Camilo Rey Domenech jugará en la Universidad de Chile, que dirige Gago. Los dos tienen 20 años."
+      ],
+      "id": "dep2",
+      "sec": "Deportes",
+      "src": "Infobae / El Gráfico",
+      "t": "Boca decidió retener a Matías Satas pese a los sondeos",
+      "u": "https://www.infobae.com/deportes/2026/12/29/la-importante-decision-que-tomo-boca-con-una-de-sus-maximas-promesas-que-jugo-apenas-90-minutos-en-primera/",
+      "v": "Juveniles"
+    },
+    {
+      "b": "El argentino eligió España como su mejor fin de semana. Azerbaiyán fue su peor golpe. Para el año que viene quiere ser más parejo.",
+      "body": [
+        "Franco Colapinto cerró su primera temporada completa en la Fórmula 1 y ya hizo cuentas. Terminó 12° en el campeonato, con 35 puntos. Sus mejores resultados fueron dos sextos puestos, en Canadá y Las Vegas. Ahora, de vacaciones, tiene definido qué quiere mejorar en 2027.",
+        "Su punto más alto fue el Gran Premio de España, en Madrid, donde terminó séptimo. “Diría que viví mi mejor fin de semana en general en la F1”, contó. También destacó las carreras de Miami y Canadá. Sumó a Italia, donde se recuperó tras una salida de pista. Y recordó Las Vegas como una carrera muy divertida.",
+        "El momento más amargo llegó en Azerbaiyán. En un relanzamiento tras el safety car, frenó tarde con los neumáticos todavía fríos. Bloqueó las ruedas y chocó a Pierre Gasly, su propio compañero. El Alpine de Gasly golpeó además al McLaren de Lando Norris. Los tres quedaron afuera.",
+        "Fue su primer abandono de la temporada y le valió una sanción en la grilla. Colapinto reconoció que fue su error más grande del año. Admitió que le costó caro al equipo. Flavio Briatore, asesor ejecutivo de Alpine, se había mostrado muy decepcionado por la maniobra. El piloto destacó el apoyo del equipo para levantarse anímicamente.",
+        "El objetivo para 2027 es la regularidad. Quiere sacarle casi todo al auto, incluso cuando no se sienta cómodo con él. Explicó que las sensaciones cambiaban mucho de una pista a otra. Este año logró grandes carreras, pero le costó sostener ese nivel.",
+        "Los números muestran el salto. Llegó seis veces a la última tanda de clasificación. Además, terminó nueve carreras entre los diez primeros. Alpine, por su parte, pasó del último al sexto puesto entre los equipos. El objetivo inicial era ser quintos, pero el piloto valoró las metas cumplidas. Recordó que el año anterior habían sumado muy pocos puntos.",
+        "Gasly, que terminó 10° con 54 puntos, seguirá a su lado en 2027. El argentino dijo que compiten de forma sana y que aprendió del francés. La actividad volverá el 24 de febrero con las pruebas en Bahréin. El campeonato arrancará allí el 14 de marzo y tendrá 24 carreras."
+      ],
+      "id": "fon0",
+      "sec": "Fórmula 1",
+      "src": "MDZ / Grande Prêmio",
+      "t": "Colapinto eligió su gran carrera del año y ya apunta a 2027",
+      "u": "https://www.mdzol.com/deportes/2026/12/30/franco-colapinto-revelo-su-objetivo-con-alpine-para-2027-estoy-trabajando-mucho-en-eso-2005475.html",
+      "v": "Colapinto"
+    },
+    {
+      "b": "A 100 días de la carrera de motos, la obra supera el 60%. La Ciudad invierte 150 millones de dólares. El sueño mayor es el regreso de la Fórmula 1.",
+      "body": [
+        "El Autódromo Oscar y Juan Gálvez vive su mayor reforma en casi 75 años. Infobae recorrió las obras a 100 días del regreso del MotoGP. El avance supera el 60% y se espera terminar a fines de febrero. En el predio trabajan decenas de operarios, máquinas y camiones.",
+        "El cambio se nota en varios frentes. Ya se colocó la primera capa de asfalto en la pista y los escapes. Habrá un túnel nuevo de 11 metros de ancho como otro acceso principal. También se construyen 32 boxes, sala de prensa para 300 periodistas y sectores VIP.",
+        "Habrá dos trazados. El de las motos medirá 4,3 kilómetros y el pensado para la Fórmula 1, 4,9. Según las simulaciones, los autos de F1 podrían llegar a 340 kilómetros por hora.",
+        "La seguridad es otro eje de la obra. Se instalan barreras, defensas de hormigón y mallas de acero traídas en barco desde Suiza. La meta es lograr la máxima categoría que otorgan las federaciones de autos y motos. Para eso, ambas deberán inspeccionar y homologar el circuito. Diego Sánchez, representante regional del proveedor suizo Geobrugg, asegura que estará entre los más seguros. Comparó el sistema con el de Silverstone, Miami y Las Vegas.",
+        "La primera prueba llegará el 20 de marzo. Ese día correrá el campeonato argentino de motos. Si algo falla, quedarán tres semanas para corregirlo. El plato fuerte será del 9 al 11 de abril, con MotoGP, Moto2 y Moto3. Estarán los argentinos Valentín Perrone y Marco Morelli.",
+        "El Turismo Carretera también podría correr allí en agosto, para celebrar sus 90 años.",
+        "La Fórmula 1 es una apuesta más larga. El canon estimado ronda los 40 millones de dólares por año. Se busca un contrato de cinco años, que difícilmente se firme antes de 2029. Para entonces habrán vencido los acuerdos de México, Singapur y Portugal, que terminan en 2028.",
+        "El promotor local, Grupo OSD, busca inversores. En marzo se espera saber si la negociación prospera. La última carrera de F1 en el país fue en 1998. La ganó Michael Schumacher con Ferrari. Además, está anunciado que un Red Bull de F1 giraría por Buenos Aires en 2027."
+      ],
+      "id": "fon1",
+      "sec": "Fórmula 1",
+      "src": "Infobae",
+      "t": "El Autódromo avanza para el MotoGP y mira de reojo a la F1",
+      "u": "https://www.infobae.com/deportes/2026/12/29/asi-esta-el-autodromo-de-buenos-aires-a-100-dias-del-motogp-y-crece-el-sueno-de-la-f1-sera-uno-de-los-circuitos-mas-seguros-del-mundo/",
+      "v": "Autódromo"
+    },
+    {
+      "autor": "Emiliano Libman",
+      "b": "Según Libman, hay recursos a mano para el pago del 9 de enero. Lo difícil viene después, en un año electoral y sin crédito externo a tasas razonables.",
+      "body": [
+        "Libman parte de una cuenta propia. En 2027 faltarían entre US$ 15.000 y 35.000 millones. Con eso habría que cubrir vencimientos y demanda de dólares. Y es un año electoral. Además, los bonos de la reestructuración de 2020 devuelven cada vez más capital.",
+        "El primer examen es el 9 de enero, con unos US$ 4.400 millones. En julio vencen otros 5.300 millones con bonistas. El país no puede tomar deuda nueva afuera para pagar la vieja. Para Libman, la tasa que hoy pagaría es inaceptable.",
+        "Para enero, el Tesoro cuenta 1.400 millones en caja. Suma 1.000 millones pendientes de organismos y 340 millones por la venta de AySA. Unos 1.800 millones, de intereses, los compraría al Banco Central con pesos. Esa compra en principio no mueve las reservas. Pero el día del pago los dólares salen. Eso debilita al Central en un año crítico, advierte.",
+        "El Central además usó yuanes del swap con China, por unos US$ 1.788 millones. Primero los vinculó con los pagos de enero. Después, Finanzas aclaró que no se usarían para eso. A Libman le da igual: todo sale de la misma billetera. Recuerda que es deuda, con interés. Y choca con el pedido de Washington de alejarse de Pekín.",
+        "Otra opción fue pedir prestado a bancos dejando bonos en garantía. En enero de 2026 se consiguieron así US$ 3.000 millones. Con la suba del riesgo país, los bancos ya pidieron más garantías. Por ahora, el swap haría innecesario repetirlo para enero. Qué pasará el resto del año, nadie lo sabe.",
+        "Después mira a Estados Unidos. Su Tesoro le adelantó plata a Venezuela para saldar atrasos con el BID. Libman lo lee como un respaldo implícito también para la Argentina. Eso permitiría recomprar bonos, algo que Caputo dice que haría a cierto precio. Libman advierte que en esas recompras suele ganar más el acreedor.",
+        "También se confirmó la renovación del swap con Washington, por US$ 20.000 millones. No se precisaron montos, plazos ni nuevas operaciones. Libman cree que se usaría para frenar presiones sobre el dólar. Le parecería muy raro que fuera central para pagar la deuda de 2027. Milei, sin embargo, lo contó en su \"muro\" de fondos para ese año.",
+        "El mercado reaccionó bien: el riesgo país cayó y quedó debajo de 800. Según Libman, alcanzó con que el apoyo existiera, sin que llegaran dólares. La duda es qué se entrega a cambio.",
+        "Enero no es lo más difícil, sostiene. Después vienen julio, el FMI, los Bopreal y las refinanciaciones de provincias y empresas. Todo con recesión, 8,3% de desempleo y sin saber quién gobernará. Así, ve difícil que el mercado refinancie a tasas razonables.",
+        "Para Libman, el país viene aprobando cada vencimiento \"con 4\". Cree que el Gobierno haría casi cualquier cosa para aprobar, incluso alinearse con Washington. Menciona acuerdos que excluyen a China y un tratado comercial. Ese tratado no logró quórum en el Senado y quedó para 2027."
+      ],
+      "donde": "Rollover, newsletter de Cenital, 30 de diciembre",
+      "id": "ana0",
+      "sec": "Análisis",
+      "src": "Cenital",
+      "t": "Libman: enero es apenas el primer examen de la deuda",
+      "u": "https://cenital.com/9-de-enero-el-primer-examen-del-rollover-de-la-deuda/",
+      "v": "Newsletter"
+    },
+    {
+      "b": "Según el New York Times, SpaceX lo hizo en secreto durante más de un año. Musk minimiza el uso y asegura que él cortó el vínculo.",
+      "body": [
+        "Ingenieros de SpaceX usaron modelos de Anthropic para mejorar a Grok, su propio chatbot. Lo informó el miércoles el New York Times. El diario habló con más de una docena de empleados y exempleados. También revisó documentos internos.",
+        "Los equipos comparaban las respuestas de Grok con las de Claude. A veces usaban las de Claude como material de entrenamiento. Esa técnica se llama destilación. Las reglas de Anthropic prohíben usarla para crear modelos competidores sin permiso.",
+        "Anthropic ya había cortado el acceso en enero. Algunos ingenieros siguieron entrando con cuentas personales. Después recurrieron a servicios de terceros que revenden modelos ajenos. En abril la relación mejoró y muchos recuperaron Claude.",
+        "El último choque fue en noviembre. Ejecutivos de Anthropic se quejaron y SpaceX frenó el acceso. También cerró proyectos en los que trabajaban cientos de personas. Uno buscaba juntar un millón de ejemplos de Claude programando. Se detuvo en 100.000.",
+        "La información conocida no detalla cómo descubrió Anthropic el uso. Según una fuente del Times, la alertó un anuncio de octubre. Musk dijo que su asistente Grok Bot pasaría algunas tareas a Claude. La queja llegó pocas semanas después.",
+        "Musk rechazó la versión en X, pero no negó haber usado respuestas de Claude. Dijo que la cantidad fue “microscópica” frente al total usado para entrenar Grok. También sostuvo que él cortó el vínculo, por un desacuerdo sobre datos. Anthropic no quiso hacer comentarios. The Next Web aclara que no verificó el informe por su cuenta.",
+        "Las dos empresas además hacen grandes negocios entre sí. SpaceX le alquila a Anthropic potencia de sus centros de datos. La cuenta ronda los US$3.000 millones por mes. Según el Times, el equipo de Grok quedó afuera de Claude de forma definitiva. Anthropic además ganó el derecho a controlar cómo SpaceX usa sus modelos.",
+        "Por qué importa: el caso muestra cómo un competidor puede mejorar con respuestas ajenas. Anthropic antes había apuntado a un laboratorio chino. Esta vez es una empresa estadounidense. Además, es proveedora clave de la propia Anthropic. Por ahora la versión se apoya en el Times, y Musk la disputa."
+      ],
+      "id": "tec0",
+      "sec": "Tecnología",
+      "src": "The Next Web / The Decoder",
+      "t": "La empresa de Musk habría usado Claude para entrenar a Grok",
+      "u": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+      "v": "Inteligencia artificial"
+    },
+    {
+      "b": "Clientes que prometían no dejar rastro de su información ahora deben aceptar que se conserve 30 días, o pedir una excepción.",
+      "body": [
+        "Anthropic puso una condición nueva para las empresas que usan Claude Opus 5.6. El modelo salió el 21 de diciembre. Muchas tenían contratado que nada de lo enviado quedara guardado. Con este modelo, eso ya no es automático.",
+        "Sin una aprobación especial, deben permitir que se conserven pedidos y respuestas 30 días. Pueden guardarlos Anthropic o el proveedor de nube. Si la empresa no acepta, sus pedidos directos a Anthropic devuelven un error. La regla rige también en Amazon, Google y Microsoft. Los planes para particulares no cambian.",
+        "El malestar lo reveló el medio The Information. Day.ai, que vende agentes, había prometido esa protección a cientos de clientes. Su jefe, Christopher O’Donnell, dice que no puede ofrecerles Opus 5.6 a todos. Dave Lane, de la firma Twin Sun, critica la poca anticipación. Ahora aconseja no depender de un solo proveedor.",
+        "Anthropic responde que necesita esos datos para detectar ataques de hackers. Esos ataques se reparten en muchas sesiones, y cada pedido suelto parece inofensivo. La empresa asegura que no entrena sus modelos con datos empresariales sin permiso. También admite que muchos clientes tienen trabas legales para que otros guarden información.",
+        "Hay salidas, aunque limitadas. Se puede pedir la excepción, pero no todos la consiguen. Otra opción es seguir con Opus 5.5 o anteriores, que mantienen las condiciones actuales. También hay un sistema a prueba que guarda los datos en la nube del cliente. Ese sistema no admite historias clínicas.",
+        "La regla de 30 días nació en junio para los modelos más potentes. Eran Fable y Mythos. Opus 5.6 es el primero de la línea Opus que la incluye. OpenAI, en cambio, promete desde agosto no guardar datos en sus modelos avanzados. Esa opción también la reserva a clientes que acepta.",
+        "Por qué importa: muchas empresas no pueden, por ley o contrato, dejar información afuera. La nueva condición las obliga a elegir entre el modelo más nuevo y esa garantía. También afecta a quienes revenden Claude dentro de sus productos. No está claro cuántos clientes se quejaron, y The Next Web no verificó esos testimonios."
+      ],
+      "id": "tec1",
+      "sec": "Tecnología",
+      "src": "The Next Web",
+      "t": "Anthropic exige guardar datos para usar su nuevo Claude y enoja a empresas",
+      "u": "https://thenextweb.com/news/anthropic-opus-5-6-data-retention-business-customers",
+      "v": "Privacidad"
+    },
+    {
+      "b": "El servicio está en prueba: Amazon maneja el funcionamiento del agente y cada empresa decide dónde actúa y qué puede tocar.",
+      "body": [
+        "Amazon detalló cómo funciona su nuevo servicio para crear agentes con tecnología de OpenAI. Usa por dentro el mismo programa que mueve a Codex. Lo desarrollaron las dos empresas y está en versión de prueba. OpenAI había anunciado esa prueba el 1 de diciembre.",
+        "La idea es que una empresa no tenga que armar toda la maquinaria del agente. Amazon se ocupa de pedirle respuestas al modelo y hacer que ejecute cada paso. También guarda la memoria de la conversación y la resume cuando crece. Así el agente puede sostener trabajos largos. Si hace falta, reparte tareas entre agentes ayudantes. El usuario puede corregirlo o frenarlo mientras trabaja.",
+        "Las acciones concretas corren en equipos propios o en la cuenta del cliente. Cada agente opera con permisos definidos de antemano. Las llamadas al servicio quedan registradas para poder auditarlas. Los datos se guardan en la región elegida hasta que el cliente los borra.",
+        "Amazon muestra un ejemplo con facturas. Un proveedor cobra US$18.400 por una compra pactada en US$16.000. El agente nota la diferencia del 15% y frena el pago para revisión. Cuando llega la factura corregida, retoma el caso y libera la retención.",
+        "La empresa también advierte sobre un riesgo. Un documento o una página web pueden esconder órdenes que engañen al agente. Por eso recomienda que una persona apruebe las acciones con efectos fuera del sistema.",
+        "Durante la prueba, el servicio no tiene un cargo propio. Se paga el uso del modelo y de los demás recursos de Amazon. Según la documentación, funciona en Virginia, Ohio, Oregón y Mumbai. El precio puede cambiar cuando salga la versión definitiva.",
+        "Por qué importa: armar un agente que trabaje durante horas exige bastante infraestructura propia. Este servicio traslada buena parte de esa tarea a Amazon. Apunta a empresas que ya usan su nube y quieren modelos de OpenAI. Todavía es una prueba, disponible en pocas regiones."
+      ],
+      "id": "tec2",
+      "sec": "Tecnología",
+      "src": "AWS / AI.info",
+      "t": "Amazon ofrece en su nube el motor de Codex, el agente de OpenAI",
+      "u": "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "v": "Agentes"
+    },
+    {
+      "b": "MiniCPM-o 5.5, de la china OpenBMB, conversa en vivo y usa herramientas sin cortar la charla. Puede funcionar en equipos propios.",
+      "body": [
+        "OpenBMB publicó MiniCPM-o 5.5, un modelo que ve video, escucha y habla a la vez. Mientras tanto puede razonar y usar herramientas. No necesita que termines de hablar para empezar a actuar. También podés interrumpirlo o cambiarle el rumbo en plena charla.",
+        "El proyecto está vinculado a la empresa china ModelBest. Esa firma abrió el 23 de diciembre el servicio pago en internet. Los archivos para descargarlo aparecieron en los últimos días del mes.",
+        "La licencia es Apache 2.0, que permite usarlo y modificarlo, incluso comercialmente. En la madrugada del jueves sumaba unos 800 “me gusta” en Hugging Face. Las descargas del último mes rondaban las 700.",
+        "Para quien arma automatizaciones, hay un dato práctico. Su aplicación de escritorio puede derivar tareas largas a Codex o Claude Code. Esos agentes trabajan de fondo mientras la conversación por voz sigue abierta. También se puede definir qué observa el asistente y cuándo interviene. Se decide además si responde hablando o en pantalla.",
+        "Los creadores dicen que corre en una computadora o en un iPad con chip M4. Para eso redujeron la memoria necesaria de 42 a menos de 8 GB. También aseguran que así responde bastante más rápido. Sin embargo, una reseña advierte que las instrucciones publicadas solo cubren Mac. Agrega que en una Mac de 32 GB hay que apagar las herramientas. Si no, la voz no sale fluida.",
+        "Las comparaciones de rendimiento las hizo la propia OpenBMB. Según ellas, lidera entre los modelos de su tipo y tamaño. Todavía no hay mediciones independientes. Tampoco se probó con acentos distintos o ambientes ruidosos.",
+        "Por qué importa: los asistentes de voz suelen esperar su turno para contestar y actuar. Este intenta hacer todo al mismo tiempo, y se puede descargar. Sirve para probar automatizaciones manejadas por voz. El asistente puede mirar la pantalla y delegar tareas. Sus resultados todavía dependen de las pruebas del propio fabricante."
+      ],
+      "id": "tec3",
+      "sec": "Tecnología",
+      "src": "Hugging Face / Pasquale Pillitteri",
+      "t": "Un modelo abierto que mira, escucha y habla mientras hace tareas",
+      "u": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+      "v": "Open source"
+    },
+    {
+      "b": "Alexandr Wang imaginó un futuro donde las máquinas superan a las personas en los negocios. Se conoció el audio y pidió disculpas por un insulto.",
+      "body": [
+        "Alexandr Wang, el responsable de inteligencia artificial de Meta, quedó expuesto por una charla privada. El New York Times consiguió la grabación y la difundió el martes. El tono contrasta con el mensaje optimista que la empresa da en público.",
+        "La conversación fue el verano boreal pasado, ante fundadores de startups. La organizó la firma de inversión Greenoaks y duró unos 45 minutos. Wang, de 29 años, sostuvo que la IA superará a las personas creando negocios.",
+        "También planteó que gigantes como Meta podrían vaciar el resto de la economía. En ese escenario, los gobiernos repartirían la enorme riqueza generada. “Quizás el mundo termine pareciéndose a Noruega o algo así”, dijo. Contó además que entró a Meta para no quedar del lado rezagado.",
+        "Mark Zuckerberg, jefe de Meta, defiende otra idea en público. Sostiene que la IA debe dar más poder a los trabajadores, no reemplazarlos.",
+        "En la charla, Wang usó además un insulto contra personas con discapacidad intelectual. Lo aplicó para describir a los seres humanos. El mismo martes pidió perdón en X y reconoció que había estado mal.",
+        "Wang también afirmó que el diario sacó sus frases de contexto. Explicó que le habían pedido explorar escenarios provocadores. Neil Mehta, fundador de Greenoaks y entrevistador, confirmó que lo desafió a serlo. Buscaba que el público pensara en el impacto sobre el trabajo y la sociedad.",
+        "Wang agregó que toma en serio los riesgos de la tecnología. Cree que se pueden reducir con el trabajo de su laboratorio. El tema seguirá en agenda en Estados Unidos. En febrero, Zuckerberg y otros ejecutivos declararán ante un panel del Congreso sobre esos riesgos."
+      ],
+      "id": "tec4",
+      "sec": "Tecnología",
+      "src": "TechCrunch / Fast Company",
+      "t": "Lo que el jefe de IA de Meta decía en privado",
+      "u": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "v": "Meta"
+    },
+    {
+      "b": "Anuló la norma publicada hace una semana, que iba a regir sobre los datos de 2027. Dice que necesita volver a analizarla.",
+      "body": [
+        "ARCA dio marcha atrás con los nuevos informes sobre billeteras virtuales y cripto. El miércoles dejó sin efecto la norma que había publicado el 23 de diciembre. La anulación salió en el Boletín Oficial.",
+        "Los cambios iban a alcanzar los datos de 2027. La primera entrega vencía el 30 de junio de 2028. Como nada de eso empezó, no quedaron trámites ni vencimientos pendientes.",
+        "La obligación de informar recaía sobre las entidades financieras, no sobre cada usuario. Debían presentar una declaración jurada por año. También tenían que guardar la documentación durante diez años.",
+        "La norma ampliaba el intercambio automático de datos financieros con otros países. Sumaba ciertos productos de dinero electrónico, como algunas billeteras. Además, contemplaba monedas digitales de bancos centrales. También incluía inversiones indirectas en cripto, por ejemplo mediante fondos o contratos a futuro.",
+        "Importaba sobre todo a los argentinos que cobran o guardan plata en plataformas del exterior. Es el caso de usuarios de Wise, Payoneer o PayPal. Entre ellos hay trabajadores independientes y creadores de contenido.",
+        "El esquema seguía estándares internacionales de la OCDE y un acuerdo vinculado con Estados Unidos. Sumaba más datos para reportar y nuevas verificaciones. Las entidades debían registrar además dónde declara residencia fiscal cada cliente.",
+        "El freno no significa que desaparezcan los controles. Según el Consejo de Ciencias Económicas de Formosa, sigue el régimen de información anterior. Los controles locales sobre billeteras y cripto también continúan.",
+        "ARCA justificó la decisión en la necesidad de hacer nuevos análisis. No detalló qué puntos quiere cambiar. Tampoco puso fecha para una nueva versión. La resolución solo invoca razones de oportunidad y conveniencia para la anulación. La norma dada de baja también preveía corregir las presentaciones rechazadas. Para eso había que enviar una nueva declaración, sin evitar posibles sanciones."
+      ],
+      "id": "eco0",
+      "sec": "Economía",
+      "src": "Infobae / CPCE Formosa",
+      "t": "ARCA frena los nuevos controles sobre billeteras virtuales",
+      "u": "https://www.infobae.com/economia/2026/12/30/arca-suspendio-los-nuevos-controles-sobre-las-billeteras-virtuales-que-iban-a-implementarse-en-2027/",
+      "v": "ARCA"
+    },
+    {
+      "b": "Empresas e inversores ya se protegen más que antes de las legislativas de 2025. No significa que todos esperen una devaluación.",
+      "body": [
+        "Falta casi un año para votar, pero muchos ya se cubren del dólar. El sector privado tiene unos US$19.800 millones en seguros contra una suba. Son inversiones que pagan más si el peso pierde valor.",
+        "Antes de las legislativas de octubre de 2025, esa protección rondaba los US$16.500 millones. El pico de entonces ya quedó atrás. Solo en el último mes creció unos US$1.000 millones. El cálculo es de la consultora LCG.",
+        "La cifra equivale a cerca del 37% de las reservas brutas del Banco Central. También supera los US$17.200 millones que el Central compró en 2026.",
+        "Cambió además la forma de cubrirse. En 2025, el Banco Central vendía muchos contratos de dólar a futuro. Ahora casi todo pasa por títulos del Tesoro atados al dólar.",
+        "Los ahorristas también compran. Entre enero y octubre, las personas adquirieron US$26.800 millones en forma bruta. Los principales destinos fueron el turismo afuera y los depósitos en bancos locales.",
+        "En 2026, el dólar subió 11,8%, muy por debajo de la inflación, cercana al 30%.",
+        "Las compras netas de las personas también son fuertes desde que se aflojó el cepo. Entre abril de 2025 y octubre de 2026 sumaron US$45.400 millones. En ese período, vendieron mucho menos de lo que compraron.",
+        "El Gobierno busca calmar esas dudas. Javier Milei anunció un “muro” de US$120.000 millones para 2027. Infobae advierte que suma cosas distintas: reservas, préstamos disponibles e ingresos que todavía se esperan.",
+        "Entre esas partidas hay swaps con Estados Unidos y China. Son US$20.000 millones cada uno. También figuran el saldo comercial y las inversiones del RIGI. Para Infobae, la cobertura no prueba que todos esperen una devaluación. Muestra que muchos quieren limitar el riesgo de un salto brusco.",
+        "El clima ya se nota en el riesgo país. Volvió a superar los 800 puntos. Los analistas consultados por Infobae lo atribuyeron más a factores externos que locales."
+      ],
+      "id": "eco1",
+      "sec": "Economía",
+      "src": "Infobae",
+      "t": "Crece la cobertura contra un salto del dólar antes de las elecciones",
+      "u": "https://www.infobae.com/economia/2026/12/30/dolar-y-elecciones-el-mercado-aumenta-sus-seguros-contra-una-eventual-devaluacion-y-la-cobertura-ya-supero-el-pico-de-2025/",
+      "v": "Dólar"
+    },
+    {
+      "b": "El gobernador les dijo en privado que el candidato a presidente es él. Mientras, La Cámpora lo apura con la ley de apuestas.",
+      "body": [
+        "Axel Kicillof ya le puso fecha a su lanzamiento presidencial. Fue ante unos 40 intendentes de su espacio, reunidos a puertas cerradas en La Plata. Les dijo: “el candidato soy yo y lo anuncio en marzo”.",
+        "Según La Política Online, la frase desató euforia entre los jefes comunales. En el gobierno bonaerense definen 2026 como el año de construcción. Dejan 2027 para la campaña y las candidaturas. Con ese plazo, Kicillof busca descomprimir la presión de su propia tropa.",
+        "El plan tiene una escala provincial. El gobernador quiere sostener las PASO y competir con candidato propio en agosto. Un triunfo lo fortalecería para la pelea nacional. No todo el peronismo comparte esa idea.",
+        "Kicillof no ve probable que otros sectores logren suspender las primarias. La Cámpora, el massismo y la Liga de intendentes necesitarían sumar apoyos opositores. Algunos peronistas temen que las PASO junten el voto antiperonista para octubre.",
+        "Las reelecciones indefinidas de intendentes siguen trabadas. El peronismo y la oposición quieren sumar a la negociación cuatro vacantes judiciales. Son lugares en la Corte provincial. Kicillof prometió retomar el tema en febrero. Días antes se lo había pedido a Máximo Kirchner, sin una discusión de fondo.",
+        "El temor tiene un antecedente. El peronismo ganó la elección provincial de septiembre del año pasado, pero perdió en octubre. Por eso algunos miran con recelo una votación previa en agosto.",
+        "La discusión sobre las reglas excede a la provincia. Kicillof, Sergio Massa y Máximo Kirchner acordaron antes defender las PASO. En esa cumbre participaron también cuatro gobernadores peronistas.",
+        "El kirchnerismo, en tanto, abrió otro reclamo. El miércoles se publicó la ley provincial contra la ludopatía. Regula las apuestas en línea. La impulsaron los camporistas Facundo Tignanelli y Micaela Olivetto.",
+        "Tignanelli pidió al Ejecutivo reglamentarla cuanto antes. Sostiene que, sin ese paso, las empresas siguen operando sin los nuevos controles. Falta definir los controles biométricos, los aportes a fondos y la publicidad. El Gobierno provincial anunció, a la par, un sistema de alerta contra el juego ilegal.",
+        "La ley se sancionó el 10 de diciembre. Antes hubo semanas de disputas internas peronistas."
+      ],
+      "id": "pol0",
+      "sec": "Política",
+      "src": "La Política Online / Perfil",
+      "t": "Kicillof avisó a sus intendentes que anunciará su candidatura en marzo",
+      "u": "https://www.lapoliticaonline.com/politica/kicillof-a-sus-intendentes-el-candidato-soy-yo-y-lo-anuncio-en-marzo/",
+      "v": "Peronismo"
+    },
+    {
+      "b": "La vice puso en duda la reelección de Milei y descartó repetir fórmula. En el oficialismo quieren un próximo vice alineado.",
+      "body": [
+        "La pelea entre la Casa Rosada y Victoria Villarruel sumó otro capítulo. La vicepresidenta habló en el streaming de Crónica y en el Gobierno cayó mal.",
+        "Villarruel dijo no saber si Javier Milei logrará la reelección. Aclaró que no la desvela, porque no volverá a ser su vice. Tampoco cerró la puerta a acercarse a otras fuerzas.",
+        "Lo que más irritó fue su mirada sobre la Justicia. Vio “una intencionalidad” porque, según ella, solo van presos dirigentes peronistas. También consideró mala señal que los expresidentes terminen detenidos. Sobre un posible indulto a Cristina Kirchner, dijo no saber si es plausible.",
+        "Además, cuestionó la alianza del Gobierno con Estados Unidos, a la que llamó servil.",
+        "La vice también contó una escena personal. A la salida de una misa, una mujer con su hija le pidió trabajo. La iban a desalojar en un mes.",
+        "Según sus asesores, lamentó que quedara firme el fallo contra Cristina Kirchner. Se trata de la causa Vialidad. La vice siguió esa resolución por televisión, desde su despacho. Su entrevista llegó después de la que Milei dio a Pedro Rosemblat. La Política Online interpreta que ambos buscan votantes peronistas.",
+        "La respuesta oficialista llegó sin nombres propios. En Balcarce 50 la desafiaron a presentarse en 2027. Argumentan que quedaría más expuesta si se quedara callada. Un funcionario aseguró que no podría quitarle votos al Presidente por afuera.",
+        "En La Libertad Avanza fijaron además una condición para la próxima fórmula. No quieren compartir boleta con alguien que juegue por su cuenta. El próximo vice deberá responder a la Casa Rosada.",
+        "Otro libertario calificó sus dichos de tiro en el pie. La acusó de falta de lealtad con sus votantes. El entorno de Karina Milei sostuvo que Villarruel no está en el radar. Cerca del Presidente hablaron de oportunismo.",
+        "Desde el oficialismo también advirtieron que el peronismo no la va a acompañar. Un funcionario descartó que quiera ir detrás de ella.",
+        "Milei y Villarruel no aparecen juntos en público desde junio, en Rosario. Sobre la vice, ya había trascendido otro dato. Milei solo se la daría a Patricia Bullrich si llega justo."
+      ],
+      "id": "pol1",
+      "sec": "Política",
+      "src": "Perfil / La Política Online",
+      "t": "La Casa Rosada desafió a Villarruel a competir en 2027",
+      "u": "https://www.perfil.com/politica/la-casa-rosada-cruzo-a-villarruel-y-la-desafio-a-competir-en-2027-aX7jS7P5Fs77",
+      "v": "Gobierno"
+    },
+    {
+      "b": "El decreto de Delcy Rodríguez perdonó a 1.007 personas, pero no al abogado argentino. Está en huelga de hambre e incomunicado.",
+      "body": [
+        "La familia de Germán Giuliani llevó su caso a la Justicia federal argentina. Su hermana Lorena presentó este miércoles un hábeas corpus. Pide que Venezuela informe sobre su salud y le garantice atención médica. También reclama que pueda hablar con su familia y el consulado.",
+        "Giuliani es un abogado argentino, detenido desde mayo de 2025. El 10 de diciembre se conoció su condena a 30 años de prisión. La familia rechaza las acusaciones de narcotráfico.",
+        "Está en huelga de hambre en la cárcel de Yare II. Según el escrito, no habla con sus allegados desde el 20 de diciembre. La Comisión Interamericana de Derechos Humanos pidió protegerlo en abril. La Cancillería argentina dijo que seguirá gestionando su regreso.",
+        "El expediente está ligado al juez Daniel Rafecas y al fiscal Guillermo Marijuan. La hermana pidió habilitar la feria judicial de enero.",
+        "La presentación recuerda que fue detenido mientras navegaba frente a Anzoátegui. Durante los primeros 12 días, la familia no supo dónde estaba. También recoge denuncias de golpes para forzar una confesión. El pedido cita como antecedente el caso del gendarme Nahuel Gallo.",
+        "El 21 de diciembre, 31 presos de Yare II firmaron una carta. Denuncian falta de atención médica. Giuliani encabeza las firmas. Las visitas, las llamadas y la entrega de paquetes están suspendidas.",
+        "Giuliani quedó afuera del indulto que Delcy Rodríguez firmó el 14 de diciembre. El decreto alcanza a 1.007 condenados y procesados. Rodríguez, presidenta encargada, lo presentó como el más grande de la historia.",
+        "No todos los beneficiados estaban presos. Al anunciarlo, se habló de unos 300 detenidos, y el resto con medidas alternativas. La ONG Foro Penal contaba entonces 319 presos políticos.",
+        "Días después, Foro Penal había verificado 249 liberaciones o excarcelaciones. Más de 1.700 casos seguían bajo estudio. El chavismo niega que haya presos políticos y habla de delitos.",
+        "Entre quienes recuperaron la libertad plena está Perkins Rocha, asesor jurídico de María Corina Machado. Le retiraron el dispositivo electrónico que controlaba su arresto domiciliario.",
+        "Desde la oposición, Edmundo González Urrutia reclamó restituir plenamente los derechos de los liberados."
+      ],
+      "id": "lat0",
+      "sec": "Latinoamérica",
+      "src": "Infobae / La Política Online",
+      "t": "Giuliani quedó fuera del indulto y su hermana recurre a la Justicia argentina",
+      "u": "https://www.infobae.com/judiciales/2026/12/30/la-hermana-de-german-giuliani-presento-un-habeas-corpus-en-argentina-por-su-detencion-en-venezuela/",
+      "v": "Venezuela"
+    },
+    {
+      "b": "Kast reemplazó al titular de Trabajo en plena crisis. El nuevo ministro promete un paquete de medidas para la próxima semana.",
+      "body": [
+        "El gobierno de José Antonio Kast recibió un pequeño alivio. La desocupación bajó de 10% a 9,7% en el trimestre septiembre-noviembre. El dato anterior había sido el más alto en cinco años.",
+        "El problema sigue siendo grande. Más de un millón de personas buscan trabajo sin encontrarlo. Frente al año anterior, el desempleo todavía está 1,3 puntos arriba. Las mujeres lo sufren más, con 10,2%, contra 9,2% de los hombres.",
+        "La razón de fondo es que se suma más gente al mercado laboral. Esa masa creció 1,7% en un año. Los puestos ocupados apenas subieron 0,3%.",
+        "El dato es el primero del ministro Diego Schalper. Kast lo nombró el 18 de diciembre en reemplazo de Tomás Rau. Rau se fue tras nueve meses, con críticas por la marcha del empleo. Al salir, marcó diferencias sobre la política económica y presupuestaria.",
+        "Según La Política Online, chocó con el ministro de Hacienda, Jorge Quiroz. La coalición oficialista, además, pedía alguien con más respaldo político. Schalper es diputado de Renovación Nacional. Fue el cuarto cambio de gabinete desde marzo.",
+        "Por sectores, el empleo creció sobre todo en transporte, enseñanza y comercio. La informalidad quedó en 22,6%, medida con un método nuevo. La ministra de Economía, Ximena Rincón, habló de optimismo con responsabilidad. Su prioridad es destrabar permisos para que arranquen los proyectos aprobados.",
+        "Kast, por su parte, sostiene que el recambio no altera sus prioridades para 2027. Son más empleo, más seguridad y volver a crecer. Junto con Trabajo, también cambió al ministro de Energía.",
+        "La crisis también pega en las encuestas. La aprobación de Kast cayó a 22% en la última medición de Cadem. El Banco Central prevé que la economía se achique 0,5% este año.",
+        "El Gobierno ya había anunciado fondos para programas de empleo, con prioridad para los jóvenes. También propuso un bono extra por hijo para familias vulnerables, que requiere aprobación del Congreso.",
+        "Schalper calificó la baja como buena noticia, pero pidió convertirla en tendencia. La próxima semana presentará medidas junto al Presidente. Apuntan a jóvenes sin primer empleo, mujeres y personas mayores."
+      ],
+      "id": "lat1",
+      "sec": "Latinoamérica",
+      "src": "The Clinic / Infobae",
+      "t": "El desempleo en Chile baja al 9,7% tras el cambio de ministro",
+      "u": "https://www.theclinic.cl/2026/12/30/desempleo-se-ubico-bajo-el-10-en-noviembre-pero-desocupados-superan-el-millon-de-personas",
+      "v": "Chile"
+    },
+    {
+      "b": "La fintech fundada por cuatro argentinos creció con los envíos de dinero de migrantes venezolanos. Hoy opera en seis países.",
+      "body": [
+        "Takenos, una fintech argentina, sumó US$7 millones de inversores. El dinero llega como ampliación de su ronda semilla. Desde su fundación, acumula US$12 millones.",
+        "La crearon en 2022 Lucas Posada, Simón Bouché, Joaquín Herrera y Francisco Goulu. La idea inicial era resolver cobros desde el exterior. Pero encontró su mercado en los venezolanos que mandan plata a casa.",
+        "Los comienzos fueron caseros. Las operaciones se gestionaban por WhatsApp, a mano. Para mover dinero entre países usaban stablecoins, criptomonedas atadas al dólar.",
+        "Hoy el usuario carga saldo y elige a quién enviar en Venezuela. Antes de confirmar, ve el tipo de cambio. La plata llega en bolívares, a cualquier hora, por transferencia o Pago Móvil. Quien recibe no necesita cuenta en Takenos.",
+        "La empresa agregó después una tarjeta internacional y pagos con sistemas locales, como PIX. También ofrece opciones de ahorro e inversión. Más de 100 compañías usan sus soluciones.",
+        "Ahora quiere pasar de seis a 15 mercados durante 2027. Para eso necesita licencias nuevas e infraestructura en cada lugar. Los fondos también irán a productos para empresas y a contratar personal.",
+        "Uno de sus focos es Perú, donde se estiman más de 1,2 millones de venezolanos. Para instalarse allí, organizó un encuentro navideño en Lima. Asistieron unas 3.000 personas.",
+        "La apuesta tiene lógica por el tamaño de la diáspora. Según la publicación, más de 3 millones de personas dejaron Venezuela en cinco años. Además, cada país suma sus propios sistemas de pago y reglas.",
+        "La ronda aparece en un momento más flojo para el capital de riesgo regional. Hasta el tercer trimestre se invirtieron unos US$400 millones en América Latina. En igual período de 2025 habían sido unos US$500 millones.",
+        "El negocio es enorme. Las remesas hacia América Latina y el Caribe rondan los US$188.000 millones en 2026. La comisión media mundial por un envío va del 5% al 7%.",
+        "El envío digital gana peso. Más del 61% de las remesas a la región se inicia así este año. Además, el 43% de las transferencias ocurre fuera del horario bancario. Ese dato proviene de un informe de la firma Zapp."
+      ],
+      "id": "sta0",
+      "sec": "Startups",
+      "src": "El Ecosistema Startup",
+      "t": "Takenos consiguió US$7 millones y quiere llegar a 15 países",
+      "u": "https://ecosistemastartup.com/takenos-fintech-para-migrantes-busca-llegar-a-15-paises/",
+      "v": "Fintech"
+    },
+    {
+      "b": "El regulador analiza si la empresa cumplió con la seguridad y si informó bien. Podría haber sanciones.",
+      "body": [
+        "El hackeo a Ripio abrió ahora un frente con el regulador. La Comisión Nacional de Valores (CNV) va a revisar lo ocurrido. La empresa está registrada ante el organismo como proveedora de servicios cripto.",
+        "Ripio envió a la CNV dos comunicaciones formales el martes. En la primera contó la cronología, el bloqueo de retiros y sus medidas de seguridad. En la segunda anunció que los retiros volvían. Las explicaciones llegaron unas 40 horas después del incidente.",
+        "El regulador mira tres cosas. Si la seguridad era suficiente y si la reacción fue rápida. También si los inversores fueron bien informados. Si encuentra faltas, puede abrir un sumario. Las sanciones pueden ser económicas u operativas. Una falta leve podría terminar en un apercibimiento.",
+        "Un punto sensible es cómo comunicó la empresa. Según iProUP, al principio habló de mantenimiento en lugar de reconocer el ataque. Un abogado advierte que la CNV podría considerar inexacta esa información.",
+        "Sobre el dinero, Ripio dice que los bloqueos evitaron comprometer fondos y datos. Un directivo del sector señaló que no se vieron movimientos raros en sus billeteras. La versión que predomina es que no se robaron criptomonedas.",
+        "Los retiros de cripto y pesos habían quedado bloqueados por el incidente. Ripio informó al organismo reservas guardadas fuera de internet. Son más de 398 bitcoins y 1.660 unidades de ether.",
+        "El caso puede sentar un antecedente para las plataformas registradas. El titular de la CNV, Roberto Silva, había elogiado a Ripio como caso de éxito. Fue por convertir activos tradicionales en versiones digitales, como el bono AL30. La empresa fue fundada por Sebastián Serrano.",
+        "Lo que está en juego es grande. Ripio tiene más de 7 millones de usuarios en siete países, 2,1 millones en Argentina. Además, presta servicios cripto a otras plataformas, como Mercado Pago en Brasil y México.",
+        "Fuentes cercanas al regulador dicen que la CNV ya tomó cartas en el asunto. Esperaban novedades en las próximas horas.",
+        "En el sector también hubo conversaciones informales entre plataformas tras el ataque. Todavía no existe un canal formal para eso en la Cámara Fintech. El propio Serrano mencionó en X ataques hechos con agentes de inteligencia artificial."
+      ],
+      "id": "sta1",
+      "sec": "Startups",
+      "src": "iProUP",
+      "t": "La CNV investigará a Ripio tras el hackeo",
+      "u": "https://www.iproup.com/economia-digital/74374-cnv-investigara-a-ripio-por-hackeo-que-preocupa-a-ahorristas",
+      "v": "Cripto"
+    },
+    {
+      "b": "La marca sumó bancos grandes y ya lideraría en débito. Visa conserva la ventaja en crédito.",
+      "body": [
+        "La pelea entre Visa y Mastercard cambió en la Argentina. Mastercard ya tendría cerca del 55% de las tarjetas de débito. Las cifras son estimaciones del sector citadas por iProUP, sin fuente independiente.",
+        "El salto llegó al sumar al Banco Nación, al Provincia y al grupo Petersen. Solo el Nación tiene 1,3 millones de cuentas sueldo. El Provincia suma otras 1,28 millones.",
+        "En las tarjetas prepagas, la ventaja sería mucho mayor. Mastercard concentraría el 95%, gracias a Mercado Pago y Ualá. Visa todavía domina en crédito, con unos tres cuartos del mercado. Pero allí perdió a Mercado Pago, que se fue con su rival.",
+        "El débito importa porque es la tarjeta del gasto cotidiano. En septiembre hubo 186 millones de pagos con débito y 143 millones con crédito. El experto Diego Kupferberg sostiene que quien entra por débito arranca con ventaja. Después puede ofrecer crédito y otros servicios a la misma persona.",
+        "El débito representa casi el 40% de lo que se gasta por estos medios. En un año, el monto pagado con débito creció 12,4%. El de crédito, en cambio, cayó 20%.",
+        "También pesan los bancos de la familia Eskenazi. Son los de Santa Fe, Entre Ríos, San Juan y Santa Cruz. Juntos tienen más de 550.000 cuentas sueldo de empleados públicos.",
+        "Mastercard ofrece a los bancos incentivos para que sus clientes usen más las tarjetas. También les acerca herramientas contra el fraude y análisis de datos.",
+        "Visa juega otra carta. Compró Prisma por US$1.500 millones, sin incluir el negocio de cobros Payway. A través de Newpay buscaría meterse en las transferencias.",
+        "Algunas entidades siguen con Visa en débito. Es el caso de Brubank, Banco del Sol y Revolut, según proyecta la nota.",
+        "Para adelante, Mercado Pago y Cocos podrían convertir sus prepagas en tarjetas de débito. Las dos marcas enfrentan además otra amenaza: los pagos inmediatos, como las transferencias.",
+        "El antecedente regional marca la diferencia local. Según iProUP, en Brasil y México no ocurrió lo mismo con Mercado Pago. En las prepagas argentinas se mueven $0,9 billones por mes. Son apenas el 5,2% del total gastado, según el Banco Central."
+      ],
+      "id": "sta2",
+      "sec": "Startups",
+      "src": "iProUP",
+      "t": "Mastercard le saca terreno a Visa en la Argentina",
+      "u": "https://www.iproup.com/finanzas/74336-por-que-mastercard-le-gana-a-visa-en-argentina",
+      "v": "Tarjetas"
+    }
+  ],
+  "orden": [
+    "dep0",
+    "dep1",
+    "dep2",
+    "fon0",
+    "fon1",
+    "ana0",
+    "tec0",
+    "eco1",
+    "pol0",
+    "eco0",
+    "tec1",
+    "pol1",
+    "lat0",
+    "sta1",
+    "tec3",
+    "sta0",
+    "tec2",
+    "lat1",
+    "tec4",
+    "sta2"
+  ],
+  "secciones": [
+    "Deportes",
+    "Fórmula 1",
+    "Análisis",
+    "Tecnología",
+    "Economía",
+    "Política",
+    "Latinoamérica",
+    "Startups"
+  ],
+  "side": [
+    "tec0",
+    "pol0",
+    "eco1",
+    "dep0"
+  ]
+}
